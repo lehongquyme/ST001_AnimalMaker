@@ -172,10 +172,25 @@ class MyPonyFragment : WhatsappSharingFragment<FragmentMyPonyBinding, MyPonyView
             itemAnimator = null
         }
     }
+    private fun handleInstagramStickerShare() {
+        val paths = getSharePaths()
 
+        if (paths.isEmpty()) {
+            showToast(R.string.please_select_an_image)
+            return
+        }
+
+        if (paths.size > 1) {
+            showToast("Instagram Story chỉ nhận 1 sticker mỗi lần")
+            return
+        }
+
+        shareStickerToInstagramStory(paths.first())
+        resetSelection()
+    }
     private fun setupBottomButtons() {
         binding.apply {
-            btnWhatsapp.onClick { handleWhatsAppShare() }
+            btnWhatsapp.onClick { handleInstagramStickerShare() }
             btnTelegram.onClick { handleTelegramShare() }
             btnDownload.onClick { handleDownload() }
             btnShare.onClick { handleShare() }

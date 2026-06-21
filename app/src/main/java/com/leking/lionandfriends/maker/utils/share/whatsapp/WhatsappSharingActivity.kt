@@ -7,10 +7,12 @@ import android.content.Intent
 import android.util.Log
 import android.view.LayoutInflater
 import android.view.ViewGroup
+import androidx.core.content.FileProvider
 import androidx.lifecycle.ViewModel
 import androidx.viewbinding.ViewBinding
 import com.leking.lionandfriends.maker.R
 import com.leking.lionandfriends.maker.core.base.BaseFragment
+import java.io.File
 
 abstract class WhatsappSharingFragment<VB : ViewBinding, VM : ViewModel>(
     bindingInflater: (LayoutInflater, ViewGroup?, Boolean) -> VB,
@@ -31,7 +33,48 @@ abstract class WhatsappSharingFragment<VB : ViewBinding, VM : ViewModel>(
             showErrorDialog()
         }
     }
+    fun shareStickerToInstagramStory(path: String) {
+        val stickerFile = File(path)
+        if (!stickerFile.exists()) {
+            showToast(R.string.please_select_an_image)
+            return
+        }
 
+        val stickerUri = FileProvider.getUriForFile(
+            requireContext(),
+            "${requireContext().packageName}.provider",
+            stickerFile
+        )
+
+        val intent = Intent("com.instagram.share.ADD_TO_STORY").apply {
+            setPackage("com.instagram.android")
+
+            // Sticker overlay
+            putExtra("interactive_asset_uri", stickerUri)
+
+            // Nền Story
+            type = "image/png"
+            putExtra("top_background_color", "#FFFFFF")
+            putExtra("bottom_background_color", "#FFFFFF")
+
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        }
+
+        requireActivity().grantUriPermission(
+            "com.instagram.android",
+            stickerUri,
+            Intent.FLAG_GRANT_READ_URI_PERMISSION
+        )
+
+        try {
+            startActivity(intent)
+        } catch (e: ActivityNotFoundException) {
+            showToast("Instagram not installed")
+        } catch (e: Exception) {
+            showToast("Share Instagram failed")
+            Log.e("InstagramShare", "Share failed", e)
+        }
+    }
     @Deprecated("Deprecated in Java")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
