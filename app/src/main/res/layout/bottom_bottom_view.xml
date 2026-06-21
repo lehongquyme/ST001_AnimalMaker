@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="100dp"
+    app:cardElevation="100dp">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/baloo2_bold"
+        android:gravity="end"
+        android:layout_gravity="end"
+        android:includeFontPadding="false"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/app_color"
+        android:textSize="16sp"
+        tools:text="Next" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/btnIntro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="10dp"
+        app:strokeWidth="0dp"
+        app:cardBackgroundColor="@color/app_color">
+        <TextView
+            android:id="@+id/tvBtnIntroText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingVertical="10dp"
+            android:fontFamily="@font/baloo2_bold"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            tools:text="Next" />
+    </androidx.cardview.widget.CardView>
+
+
+</FrameLayout>
