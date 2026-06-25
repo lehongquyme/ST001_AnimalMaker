@@ -1,4 +1,4 @@
-package com.leking.lionandfriends.maker
+package com.tq.accendlab.lionandfriends.maker
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.leking.lionandfriends.maker", appContext.packageName)
+        assertEquals("com.tq.accendlab.lionandfriends.maker", appContext.packageName)
     }
 }

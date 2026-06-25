@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">Next</string>
+    <string name="next">\u00A0Next\u00A0</string>
     <string name="language">Language</string>
     <string name="title_1">Create Different Styles However you like</string>
     <string name="title_2">Make Your Perfect Avatar</string>
@@ -12,7 +12,7 @@
 
     <string name="permission">Permission</string>
     <string name="storage">Storage</string>
-    <string name="continue_per">Continue</string>
+    <string name="continue_per">\u00A0Continue\u00A0</string>
     <string name="notification">Notification</string>
     <string name="granted_notification">Notification permission granted</string>
     <string name="granted_storage">Storage permission granted</string>

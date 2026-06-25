@@ -93,7 +93,7 @@
             android:scaleType="fitXY" />
 
     </FrameLayout>
-    <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+    <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/appCompatTextView2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

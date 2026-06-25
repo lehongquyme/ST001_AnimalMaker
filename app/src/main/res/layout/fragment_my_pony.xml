@@ -142,7 +142,7 @@
         android:fontFamily="@font/baloo2_bold"
         android:gravity="center"
         android:text="@string/no_item_here"
-        android:textColor="@color/app_color"
+        android:textColor="@color/white"
         android:textSize="18sp"
         android:visibility="gone"
         app:layout_constraintBottom_toTopOf="@+id/lnlBottom"

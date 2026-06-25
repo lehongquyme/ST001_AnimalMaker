@@ -67,8 +67,8 @@
                 android:resource="@xml/provider" />
         </provider>
         <provider
-            android:name="com.leking.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
-            android:authorities="com.leking.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
+            android:name="com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
+            android:authorities="com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
             android:exported="true"
             android:readPermission="com.whatsapp.sticker.READ" />
     </application>

@@ -75,7 +75,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv1"
                     style="@style/single_marquee"
                     android:layout_width="0dp"
@@ -127,7 +127,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv2"
                     style="@style/single_marquee"
                     android:layout_width="0dp"
@@ -181,7 +181,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv3"
                     style="@style/single_marquee"
                     android:layout_width="0dp"
@@ -233,7 +233,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv4"
                     style="@style/single_marquee"
                     android:layout_width="0dp"
@@ -287,7 +287,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv5"
                     style="@style/single_marquee"
                     android:layout_width="0dp"
@@ -339,7 +339,7 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
-                <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv6"
                     style="@style/single_marquee"
                     android:layout_width="0dp"

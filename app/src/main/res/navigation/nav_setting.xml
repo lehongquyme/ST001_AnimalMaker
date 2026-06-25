@@ -7,7 +7,7 @@
     >
     <fragment
         android:id="@+id/setting"
-        android:name="com.leking.lionandfriends.maker.ui.main.setting.SettingFragment"
+        android:name="com.tq.accendlab.lionandfriends.maker.ui.main.setting.SettingFragment"
         tools:layout="@layout/fragment_setting"
         android:label="My Setting" >
         <action
@@ -22,7 +22,7 @@
 
     <fragment
         android:id="@+id/language"
-        android:name="com.leking.lionandfriends.maker.ui.language.LanguageFragment"
+        android:name="com.tq.accendlab.lionandfriends.maker.ui.language.LanguageFragment"
         android:label="Language"
         tools:layout="@layout/fragment_language" >
         <action

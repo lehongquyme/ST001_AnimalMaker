@@ -2,7 +2,7 @@
 <!-- values-pt/strings.xml -->
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">Avançar</string>
+    <string name="next">\u00A0Avançar\u00A0</string>
     <string name="language">Idioma</string>
     <string name="title_1">Crie diferentes estilos como quiser</string>
     <string name="title_2">Crie o seu avatar perfeito</string>
@@ -14,7 +14,7 @@
 
     <string name="permission">Permissão</string>
     <string name="storage">Armazenamento</string>
-    <string name="continue_per">Continuar</string>
+    <string name="continue_per">\u00A0Continuar\u00A0</string>
     <string name="notification">Notificação</string>
     <string name="granted_notification">Permissão de notificação concedida</string>
     <string name="granted_storage">Permissão de armazenamento concedida</string>
@@ -107,4 +107,16 @@
     <string name="enter_your_package_name">Digite o nome do pacote</string>
     <string name="please_enter_your_package_name">Digite o nome do pacote!</string>
     <string name="this_action_may_contain_advertising">Esta ação pode conter anúncios</string>
+    <string name="quick">Rápido</string>
+    <string name="fluffy_cat_chill">Gato fofinho relaxando</string>
+    <string name="granted_camera">Permissão da câmera negada</string>
+    <string name="ad_is_not_ready_please_try_again">O anúncio não está pronto. Tente novamente.</string>
+    <string name="please_watch_the_full_ad_to_continue">Por favor, assista ao anúncio completo para continuar.</string>
+    <string name="ad_failed_please_try_again">Falha no anúncio. Tente novamente.</string>
+    <string name="ads_not_ready">Anúncios não prontos</string>
+    <string name="please_watch_full_ad">Por favor, assista ao anúncio completo</string>
+    <string name="please_wait">Por favor, aguarde</string>
+    <string name="speech">Fala</string>
+    <string name="background">Plano de fundo</string>
+    <string name="sticker">Adesivo</string>
 </resources>

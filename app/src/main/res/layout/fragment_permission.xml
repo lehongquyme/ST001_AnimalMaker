@@ -143,7 +143,7 @@
 
         <include layout="@layout/ads_native_collap_avg_shimmer" />
     </FrameLayout>
-    <com.leking.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+    <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvContinue"
         android:visibility="gone"
         android:layout_width="wrap_content"

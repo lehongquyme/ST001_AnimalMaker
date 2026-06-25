@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "116199680028",
-    "project_id": "lionandfriends-f4f57",
-    "storage_bucket": "lionandfriends-f4f57.firebasestorage.app"
+    "project_number": "702464302976",
+    "project_id": "lionandfriends-a4cdc",
+    "storage_bucket": "lionandfriends-a4cdc.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:116199680028:android:1a5b1add05e6bd4bb697d9",
+        "mobilesdk_app_id": "1:702464302976:android:e03b796d29a672fc56ab65",
         "android_client_info": {
-          "package_name": "com.leking.lionandfriends.maker"
+          "package_name": "com.tq.accendlab.lionandfriends.maker"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDp8cFkL_wS1LMPWng2hbsAn-L7KWnLmsI"
+          "current_key": "AIzaSyBSzgDlgOQhaokUFxVyv5pKW1ktTBA6xq0"
         }
       ],
       "services": {

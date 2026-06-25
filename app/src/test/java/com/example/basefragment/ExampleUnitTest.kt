@@ -1,4 +1,4 @@
-package com.leking.lionandfriends.maker
+package com.tq.accendlab.lionandfriends.maker
 
 import org.junit.Test
 

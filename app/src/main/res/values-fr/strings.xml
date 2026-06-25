@@ -2,7 +2,7 @@
 <!-- values-fr/strings.xml -->
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">Suivant</string>
+    <string name="next">\u00A0Suivant\u00A0</string>
     <string name="language">Langue</string>
     <string name="title_1">Créez différents styles comme vous le souhaitez</string>
     <string name="title_2">Créez votre avatar parfait</string>
@@ -14,7 +14,7 @@
 
     <string name="permission">Autorisation</string>
     <string name="storage">Stockage</string>
-    <string name="continue_per">Continuer</string>
+    <string name="continue_per">\u00A0Continuer\u00A0</string>
     <string name="notification">Notification</string>
     <string name="granted_notification">Autorisation de notification accordée</string>
     <string name="granted_storage">Autorisation de stockage accordée</string>
@@ -107,4 +107,16 @@
     <string name="enter_your_package_name">Saisir le nom du package</string>
     <string name="please_enter_your_package_name">Veuillez saisir votre nom de package !</string>
     <string name="this_action_may_contain_advertising">Cette action peut contenir des publicités</string>
+    <string name="quick">Rapide</string>
+    <string name="fluffy_cat_chill">Chat duveteux détendu</string>
+    <string name="granted_camera">Autorisation de la caméra refusée</string>
+    <string name="ad_is_not_ready_please_try_again">La publicité n\'est pas prête. Veuillez réessayer.</string>
+    <string name="please_watch_the_full_ad_to_continue">Veuillez regarder la publicité complète pour continuer.</string>
+    <string name="ad_failed_please_try_again">Échec de la publicité. Veuillez réessayer.</string>
+    <string name="ads_not_ready">Publicités non prêtes</string>
+    <string name="please_watch_full_ad">Veuillez regarder la publicité complète</string>
+    <string name="please_wait">Veuillez patienter</string>
+    <string name="speech">Voix</string>
+    <string name="background">Arrière-plan</string>
+    <string name="sticker">Autocollant</string>
 </resources>

@@ -2,7 +2,7 @@
 <!-- values-hi/strings.xml -->
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">आगे</string>
+    <string name="next">\u00A0आगे\u00A0</string>
     <string name="language">भाषा</string>
     <string name="title_1">अपनी पसंद के अनुसार अलग-अलग स्टाइल बनाएं</string>
     <string name="title_2">अपना परफेक्ट अवतार बनाएं</string>
@@ -14,7 +14,7 @@
 
     <string name="permission">अनुमति</string>
     <string name="storage">स्टोरेज</string>
-    <string name="continue_per">जारी रखें</string>
+    <string name="continue_per">\u00A0जारी रखें\u00A0</string>
     <string name="notification">सूचना</string>
     <string name="granted_notification">सूचना की अनुमति दी गई</string>
     <string name="granted_storage">स्टोरेज की अनुमति दी गई</string>
@@ -107,4 +107,16 @@
     <string name="enter_your_package_name">अपना पैकेज नाम दर्ज करें</string>
     <string name="please_enter_your_package_name">कृपया अपना पैकेज नाम दर्ज करें!</string>
     <string name="this_action_may_contain_advertising">इस क्रिया में विज्ञापन हो सकते हैं</string>
+    <string name="quick">त्वरित</string>
+    <string name="fluffy_cat_chill">आराम करती फूली-फूली बिल्ली</string>
+    <string name="granted_camera">कैमरा अनुमति अस्वीकृत</string>
+    <string name="ad_is_not_ready_please_try_again">विज्ञापन अभी तैयार नहीं है। कृपया पुनः प्रयास करें।</string>
+    <string name="please_watch_the_full_ad_to_continue">कृपया आगे बढ़ने के लिए पूरा विज्ञापन देखें।</string>
+    <string name="ad_failed_please_try_again">विज्ञापन लोड नहीं हुआ। कृपया पुनः प्रयास करें।</string>
+    <string name="ads_not_ready">विज्ञापन तैयार नहीं हैं</string>
+    <string name="please_watch_full_ad">कृपया पूरा विज्ञापन देखें</string>
+    <string name="please_wait">कृपया प्रतीक्षा करें</string>
+    <string name="speech">आवाज़</string>
+    <string name="background">पृष्ठभूमि</string>
+    <string name="sticker">स्टिकर</string>
 </resources>

@@ -2,7 +2,7 @@
 <!-- values-id/strings.xml -->
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">Lanjut</string>
+    <string name="next">\u00A0Lanjut\u00A0</string>
     <string name="language">Bahasa</string>
     <string name="title_1">Buat berbagai gaya sesuai keinginanmu</string>
     <string name="title_2">Buat avatar sempurnamu</string>
@@ -14,7 +14,7 @@
 
     <string name="permission">Izin</string>
     <string name="storage">Penyimpanan</string>
-    <string name="continue_per">Lanjutkan</string>
+    <string name="continue_per">\u00A0Lanjutkan\u00A0</string>
     <string name="notification">Notifikasi</string>
     <string name="granted_notification">Izin notifikasi diberikan</string>
     <string name="granted_storage">Izin penyimpanan diberikan</string>
@@ -107,4 +107,16 @@
     <string name="enter_your_package_name">Masukkan nama paket</string>
     <string name="please_enter_your_package_name">Masukkan nama paket!</string>
     <string name="this_action_may_contain_advertising">Tindakan ini mungkin mengandung iklan</string>
+    <string name="quick">Cepat</string>
+    <string name="fluffy_cat_chill">Kucing berbulu santai</string>
+    <string name="granted_camera">Izin kamera ditolak</string>
+    <string name="ad_is_not_ready_please_try_again">Iklan belum siap. Silakan coba lagi.</string>
+    <string name="please_watch_the_full_ad_to_continue">Silakan tonton iklan sampai selesai untuk melanjutkan.</string>
+    <string name="ad_failed_please_try_again">Iklan gagal dimuat. Silakan coba lagi.</string>
+    <string name="ads_not_ready">Iklan Belum Siap</string>
+    <string name="please_watch_full_ad">Silakan Tonton Iklan Sampai Selesai</string>
+    <string name="please_wait">Harap tunggu</string>
+    <string name="speech">Suara</string>
+    <string name="background">Latar Belakang</string>
+    <string name="sticker">Stiker</string>
 </resources>

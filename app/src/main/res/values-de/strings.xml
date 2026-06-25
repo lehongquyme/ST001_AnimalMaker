@@ -2,7 +2,7 @@
 <!-- values-de/strings.xml -->
 <resources>
     <string name="app_name">LionAndFriends: Animal Maker</string>
-    <string name="next">Weiter</string>
+    <string name="next">\u00A0Weiter\u00A0</string>
     <string name="language">Sprache</string>
     <string name="title_1">Erstelle verschiedene Stile, wie du möchtest</string>
     <string name="title_2">Erstelle deinen perfekten Avatar</string>
@@ -14,7 +14,7 @@
 
     <string name="permission">Berechtigung</string>
     <string name="storage">Speicher</string>
-    <string name="continue_per">Weiter</string>
+    <string name="continue_per">\u00A0Weiter\u00A0</string>
     <string name="notification">Benachrichtigung</string>
     <string name="granted_notification">Benachrichtigungsberechtigung erteilt</string>
     <string name="granted_storage">Speicherberechtigung erteilt</string>
@@ -107,4 +107,16 @@
     <string name="enter_your_package_name">Paketnamen eingeben</string>
     <string name="please_enter_your_package_name">Bitte gib deinen Paketnamen ein!</string>
     <string name="this_action_may_contain_advertising">Diese Aktion kann Werbung enthalten</string>
+    <string name="quick">Schnell</string>
+    <string name="fluffy_cat_chill">Entspannte flauschige Katze</string>
+    <string name="granted_camera">Kameraberechtigung verweigert</string>
+    <string name="ad_is_not_ready_please_try_again">Die Anzeige ist noch nicht bereit. Bitte versuchen Sie es erneut.</string>
+    <string name="please_watch_the_full_ad_to_continue">Bitte sehen Sie sich die vollständige Anzeige an, um fortzufahren.</string>
+    <string name="ad_failed_please_try_again">Anzeige fehlgeschlagen. Bitte versuchen Sie es erneut.</string>
+    <string name="ads_not_ready">Anzeigen nicht bereit</string>
+    <string name="please_watch_full_ad">Bitte die vollständige Anzeige ansehen</string>
+    <string name="please_wait">Bitte warten</string>
+    <string name="speech">Sprache</string>
+    <string name="background">Hintergrund</string>
+    <string name="sticker">Sticker</string>
 </resources>
