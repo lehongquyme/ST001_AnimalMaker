@@ -43,6 +43,7 @@ class ViewModelActivity @Inject constructor(
     val speechs:              StateFlow<List<String>>      = appDataManager.speechs
     val myDesignPaths:        StateFlow<List<String>>      = appDataManager.myDesignPaths
     val isLoading:            StateFlow<Boolean>           = appDataManager.isLoading
+
     val error:                StateFlow<String?>           = appDataManager.error
     var cosplayBitmap: Bitmap? = null
     var userResultBitmap: Bitmap? = null
@@ -61,7 +62,8 @@ class ViewModelActivity @Inject constructor(
     val isFetchingOnlineFlow: StateFlow<Boolean> = _isFetchingOnline.asStateFlow()
     private val _imagesReady = MutableStateFlow(false)
     val imagesReady: StateFlow<Boolean> = _imagesReady.asStateFlow()
-
+    private val _localDataReady = MutableStateFlow(false)
+    val localDataReady: StateFlow<Boolean> = _localDataReady.asStateFlow()
     fun notifyImagesReady() {
         _imagesReady.value = true
     }
@@ -83,7 +85,7 @@ class ViewModelActivity @Inject constructor(
                 if (!hasCache) {
                     appDataManager.loadInitialData()
                 }
-
+                _localDataReady.value = true
                 Log.d("ViewModelActivity", "📦 After quick load — customized: ${appDataManager.customizedCharacters.value.size}")
 
                 // ✅ Bước 2: Fetch online SAU KHI local đã ổn định
@@ -133,7 +135,11 @@ class ViewModelActivity @Inject constructor(
     }
 
     fun forceReloadAll() {
-        viewModelScope.launch { appDataManager.forceReloadAll() }
+        viewModelScope.launch {
+            _localDataReady.value = false  // reset trước
+            appDataManager.forceReloadAll()
+            _localDataReady.value = true   // xong
+        }
     }
 
     fun refreshApiData() {

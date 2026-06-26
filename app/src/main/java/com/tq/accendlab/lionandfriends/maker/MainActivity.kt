@@ -251,8 +251,8 @@ class MainActivity : AppCompatActivity() , LoadingController{
 
     override fun onCreate(savedInstanceState: Bundle?) {
         setupFirebaseNotification()
-        Admob.getInstance().setTimeLimitShowAds(3000)
-        Admob.getInstance().setTimeCountdownNativeCollab(18000)
+        Admob.getInstance().setTimeLimitShowAds(10000)
+        Admob.getInstance().setTimeCountdownNativeCollab(10000)
         Admob.getInstance().loadNativeAll(
             this,
             getString(R.string.native_all)

@@ -33,6 +33,7 @@ import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManage
 import com.tq.accendlab.lionandfriends.maker.databinding.FragmentSplashBinding
 import com.tencent.mmkv.MMKV
 import dagger.hilt.android.AndroidEntryPoint
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -51,67 +52,43 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
     private var progressAnimator: ValueAnimator? = null
     private var currentOverlayFraction = 1f
     private var hasNavigated = false
-    private var adReady = false
+    private var pendingNavigate = false
+    private var navigateJob: Job? = null  // ← thêm
 
     var interCallBack: InterCallback? = null
 
     companion object {
         private const val MIN_SPLASH_MS = 5_000L
-        private const val API_TIMEOUT_MS = 8_000L
     }
 
-    override fun onBackPressed(): Boolean {
-        return true
-    }
+    override fun onBackPressed(): Boolean = true
+
     // ── INIT ──────────────────────────────────────────────────────────────────
 
     override fun initView() {
-        interCallBack = object : InterCallback() {
-            private fun next() {
-                completeProgress { goToHome() }
-            }
-
-            override fun onNextAction() {
-                next()
-            }
-
-            override fun onAdClosedByUser() {
-                next()
-            }
-
-            override fun onAdFailedToLoad(error: com.google.android.gms.ads.LoadAdError?) {
-                next()
-            }
-
-            override fun onAdFailedToShow(adError: com.google.android.gms.ads.AdError?) {
-                next()
-            }
-        }
-        Admob.getInstance().loadSplashInterAds(
-            requireActivity(), getString(R.string.inter_splash), 30000, 0, interCallBack
-        )
-        // ✅ Warm up font — giữ nguyên, nhẹ
         ResourcesCompat.getFont(requireContext(), R.font.baloo2_extrabold)
-
-        // ✅ Bỏ OuterStrokeShadownTextView warm up — không cần thiết
-        // val dummyView = OuterStrokeShadownTextView(requireContext())
-
-        // ✅ Bỏ AsyncLayoutInflater ở đây — inflate fragment_home quá nặng
-        // AsyncLayoutInflater(requireContext()).inflate(R.layout.fragment_home, null) { _, _, _ -> }
-
         checkAndClearDataIfNewVersion()
 
-        binding.progressWrapper.post {
-            startFakeProgress()
-
-            // ✅ Preload fragment_home SAU khi splash đã hiển thị xong
-            AsyncLayoutInflater(requireContext()).inflate(
-                R.layout.fragment_home, null
-            ) { _, _, _ -> }
+        interCallBack = object : InterCallback() {
+            override fun onNextAction() {
+                super.onNextAction()
+                viewModel.triggerNavigate()
+            }
+            override fun onAdFailedToLoad(error: com.google.android.gms.ads.LoadAdError?) {
+                viewModel.triggerNavigate()
+            }
+            override fun onAdFailedToShow(adError: com.google.android.gms.ads.AdError?) {
+                viewModel.triggerNavigate()
+            }
         }
 
+        if (isNetworkAvailable()) {
+            Admob.getInstance().loadSplashInterAds(
+                requireActivity(), getString(R.string.inter_splash), 30000, 0, interCallBack
+            )
+        }
 
-
+        binding.progressWrapper.post { startFakeProgress() }
     }
 
     private fun checkAndClearDataIfNewVersion() {
@@ -121,20 +98,12 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
         val savedVersion = sharedPreferences.getVersionCode()
 
         if (savedVersion != currentVersion) {
-            // ✅ Xóa MMKV
             MMKV.defaultMMKV().clearAll()
-
-            // ✅ Xóa SharedPreferences (giữ lại language)
             sharedPreferences.clearAll()
-
-            // ✅ Xóa file cache
             context.filesDir.deleteRecursively()
             context.cacheDir.deleteRecursively()
             context.externalCacheDir?.deleteRecursively()
-
-            // ✅ Set lại version SAU khi clear
             sharedPreferences.setVersionCode(currentVersion)
-
             viewLifecycleOwner.lifecycleScope.launch {
                 mainViewModel.forceReloadAll()
             }
@@ -143,31 +112,67 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
 
     override fun viewListener() {}
 
+    // ── OBSERVE ───────────────────────────────────────────────────────────────
+
     override fun observeData() {
-        // Launch trên background, không block main thread
-        viewLifecycleOwner.lifecycleScope.launch {
-            viewModel.startSplashTimer(
-                hasOnlineTemplates = mainViewModel.templates.value.any { it.id.startsWith("online_") },
-                waitForOnline = {
-                    mainViewModel.templates.first { list ->
-                        list.any { it.id.startsWith("online_") }
-                    }
-                },
-                waitForImages = {
-                    mainViewModel.imagesReady.first { it }  // ✅ chờ true
-                }
-            )
+        lifecycleScope.launch {
+            viewModel.dataReadySignal.first { it }
+
+            if (!isNetworkAvailable()) {
+                viewModel.triggerNavigate()
+                return@launch
+            }
+
+            val adShown = withTimeoutOrNull(8_000L) {
+                viewModel.navigateSignal.first { it }
+            }
+            if (adShown == null) viewModel.triggerNavigate()
         }
 
-        viewLifecycleOwner.lifecycleScope.launch {
-            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                viewModel.readyToNavigate.collect {
-                    completeProgress {
-                        goToHome()
-                    }
-                }
-            }
+        lifecycleScope.launch {
+            viewModel.navigateSignal.first { it }
+            completeProgress { goToHome() }
         }
+    }
+
+    // ── RESUME ────────────────────────────────────────────────────────────────
+
+    override fun onResume() {
+        super.onResume()
+        progressAnimator?.resume()
+
+        if (hasNavigated) return
+
+        if (pendingNavigate) {
+            pendingNavigate = false
+            doNavigate()
+            return
+        }
+
+        if (viewModel.navigateSignal.value) {
+            goToHome(); return
+        }
+
+        viewModel.startSplashTimer(
+            hasNetwork = isNetworkAvailable(),
+            hasOnlineTemplates = mainViewModel.templates.value.any { it.id.startsWith("online_") },
+            templatesFlow = mainViewModel.templates,
+            imagesReadyFlow = mainViewModel.imagesReady,
+            localDataReadyFlow = mainViewModel.localDataReady
+        )
+
+        navigateJob?.cancel()
+        navigateJob = lifecycleScope.launch {
+            viewModel.navigateSignal.first { it }
+            goToHome()
+        }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        progressAnimator?.pause()
+        navigateJob?.cancel()
+        navigateJob = null
     }
 
     override fun bindViewModel() {}
@@ -180,7 +185,6 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
 
     // ── PROGRESS ──────────────────────────────────────────────────────────────
 
-    // Giả lập 80% progress trong MIN_SPLASH_MS, dừng chờ data
     private fun startFakeProgress() {
         animateOverlayTo(targetFraction = 0.2f, duration = MIN_SPLASH_MS)
     }
@@ -196,78 +200,48 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
         val capRight = binding.progressCap
         val container = binding.progressWrapper
 
-        val containerWidth = container.width
-        if (containerWidth <= 0) {
-            onEnd?.invoke(); return
-        }
-
-        // Offset bù cho capRight margin (10dp start) + độ rộng cap (11dp)
-        val density = resources.displayMetrics.density
-        val capOffset = (10 + 11) * density  // marginStart + width của capRight
+        if (container.width <= 0) { onEnd?.invoke(); return }
 
         progressAnimator = ValueAnimator.ofFloat(currentOverlayFraction, targetFraction).apply {
             this.duration = duration
             interpolator = DecelerateInterpolator()
-
             addUpdateListener { anim ->
                 val fraction = anim.animatedValue as Float
                 currentOverlayFraction = fraction
-
-                val density = resources.displayMetrics.density
                 val total = container.width.toFloat()
-
-                // overlay.left = marginStart = 18dp (vị trí gốc của overlay trong container clip)
-                // fraction=1 → overlay dịch trái về x=0 → translateX = -overlay.left
-                // fraction=0 → overlay dịch phải ra ngoài → translateX = total - overlay.left
-                val overlayLeft = overlay.left.toFloat() - dpToPx(
-                    requireContext(),
-                    18
-                )  // lấy trực tiếp từ view, không cần tính dp
-
-                val translateX = (total - overlayLeft) * (1f - fraction) - overlayLeft * fraction
-                // rút gọn: translateX = (total - overlayLeft) * (1f - fraction) - overlayLeft * fraction
-                //        = total*(1-f) - overlayLeft*(1-f) - overlayLeft*f
-                //        = total*(1-f) - overlayLeft
-
-                // Đơn giản hơn:
+                val overlayLeft = overlay.left.toFloat() - dpToPx(requireContext(), 18)
                 val tx = total * (1f - fraction) - overlayLeft
-
                 overlay.translationX = tx
                 capRight.translationX = tx
             }
-
             addListener(object : AnimatorListenerAdapter() {
-                override fun onAnimationEnd(animation: Animator) {
-                    onEnd?.invoke()
-                }
-
+                override fun onAnimationEnd(animation: Animator) { onEnd?.invoke() }
                 override fun onAnimationCancel(animation: Animator) {}
             })
-
             start()
         }
     }
 
     private fun completeProgress(onDone: () -> Unit) {
-        animateOverlayTo(targetFraction = 0f, duration = 500L, onEnd = {
-//            binding.progressWrapper.visibility = View.GONE
-            onDone()
-        })
+        animateOverlayTo(targetFraction = 0f, duration = 500L, onEnd = { onDone() })
     }
+
     // ── NAVIGATE ──────────────────────────────────────────────────────────────
 
     private fun goToHome() {
         if (hasNavigated) return
-        if (!isAdded || isDetached || isRemoving) return
         hasNavigated = true
-        lifecycleScope.launch {
-            if (!isLanuageScreen()) {
-                toLanguage()
-            } else {
-                toIntro()
-            }
+        if (!isAdded || isDetached || isRemoving || activity == null) {
+            pendingNavigate = true
+            return
         }
+        doNavigate()
+    }
 
+    private fun doNavigate() {
+        lifecycleScope.launch {
+            if (!isLanuageScreen()) toLanguage() else toIntro()
+        }
     }
 
     // ── NETWORK ───────────────────────────────────────────────────────────────
@@ -282,22 +256,9 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
             @Suppress("DEPRECATION")
             cm.activeNetworkInfo?.isConnected == true
         }
-    } catch (e: Exception) {
-        false
-    }
+    } catch (e: Exception) { false }
 
     // ── LIFECYCLE ─────────────────────────────────────────────────────────────
-    override fun onPause() {
-        super.onPause()
-        // Dừng animator, giữ nguyên currentOverlayFraction
-        progressAnimator?.pause()
-    }
-
-    override fun onResume() {
-        super.onResume()
-        // Chạy tiếp từ chỗ dừng
-        progressAnimator?.resume()
-    }
 
     override fun onDestroyView() {
         super.onDestroyView()
