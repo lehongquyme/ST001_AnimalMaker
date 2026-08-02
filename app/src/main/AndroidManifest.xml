@@ -2,7 +2,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
 
@@ -26,6 +25,9 @@
         android:hardwareAccelerated="true"
         android:largeHeap="true"
         >
+        <meta-data
+            android:name="google_analytics_automatic_screen_reporting_enabled"
+            android:value="true" />
         <meta-data
             android:name="com.google.android.gms.ads.flag.NATIVE_AD_DEBUGGER_ENABLED"
             android:value="false" />
@@ -67,8 +69,8 @@
                 android:resource="@xml/provider" />
         </provider>
         <provider
-            android:name="com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
-            android:authorities="com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
+            android:name="com.tqascend.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
+            android:authorities="com.tqascend.lionandfriends.maker.utils.share.whatsapp.StickerContentProvider"
             android:exported="true"
             android:readPermission="com.whatsapp.sticker.READ" />
     </application>

@@ -119,4 +119,15 @@
     <string name="speech">Voix</string>
     <string name="background">Arrière-plan</string>
     <string name="sticker">Autocollant</string>
+    <string name="assistant_mascot_description">Le petit ours assistant fait coucou</string>
+    <string name="assistant_close">Fermer l’assistant</string>
+    <string name="assistant_guide_button">Guide-moi</string>
+    <string name="assistant_next_button">Suivant</string>
+    <string name="assistant_done_button">Compris</string>
+    <string name="assistant_first_welcome">Bienvenue dans %1$s ! Je suis ton petit assistant hors ligne. Je vais t’apprendre à créer un adorable ami animal !</string>
+    <string name="assistant_welcome_back">Bon retour dans %1$s ! Créons-nous un nouvel ami aujourd’hui ?</string>
+    <string name="assistant_need_help">Besoin d’aide ? Choisis un personnage ou appuie sur Guide pour recommencer.</string>
+    <string name="assistant_guide_choose">Étape 1 : Sur l’écran d’accueil, choisis Create pour ouvrir la liste des personnages.</string>
+    <string name="assistant_guide_customize">Étape 2 : Choisis ton personnage, puis modifie ses parties, ses couleurs et ses accessoires.</string>
+    <string name="assistant_guide_save">Étape 3 : Appuie sur Done pour enregistrer ta création. Tu peux ensuite la revoir, ajouter un arrière-plan et la partager.</string>
 </resources>

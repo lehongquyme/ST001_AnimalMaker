@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/splash"
-        android:name="com.tq.accendlab.lionandfriends.maker.ui.onboarding.splash.SplashFragment"
+        android:name="com.tqascend.lionandfriends.maker.ui.onboarding.splash.SplashFragment"
         android:label="Splash"
         tools:layout="@layout/fragment_splash">
         <action
@@ -24,7 +24,7 @@
 
     <fragment
         android:id="@+id/language"
-        android:name="com.tq.accendlab.lionandfriends.maker.ui.language.LanguageFragment"
+        android:name="com.tqascend.lionandfriends.maker.ui.language.LanguageFragment"
         android:label="Language"
         tools:layout="@layout/fragment_language">
         <action
@@ -36,7 +36,7 @@
 
     <fragment
         android:id="@+id/intro"
-        android:name="com.tq.accendlab.lionandfriends.maker.ui.onboarding.intro.IntroFragment"
+        android:name="com.tqascend.lionandfriends.maker.ui.onboarding.intro.IntroFragment"
         android:label="Intro"
         tools:layout="@layout/fragment_intro">
         <action
@@ -57,7 +57,7 @@
 
     <fragment
         android:id="@+id/permission"
-        android:name="com.tq.accendlab.lionandfriends.maker.ui.onboarding.permission.PermissionFragment"
+        android:name="com.tqascend.lionandfriends.maker.ui.onboarding.permission.PermissionFragment"
         android:label="Permission"
         tools:layout="@layout/fragment_permission">
         <action

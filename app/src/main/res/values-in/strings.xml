@@ -119,4 +119,15 @@
     <string name="speech">Suara</string>
     <string name="background">Latar Belakang</string>
     <string name="sticker">Stiker</string>
+    <string name="assistant_mascot_description">Beruang kecil asisten sedang melambaikan tangan</string>
+    <string name="assistant_close">Tutup asisten</string>
+    <string name="assistant_guide_button">Beri saya panduan</string>
+    <string name="assistant_next_button">Berikutnya</string>
+    <string name="assistant_done_button">Mengerti</string>
+    <string name="assistant_first_welcome">Selamat datang di %1$s! Aku Beruang Kecil, asisten offline kamu. Aku akan menunjukkan cara membuat teman hewan yang lucu!</string>
+    <string name="assistant_welcome_back">Selamat datang kembali di %1$s! Mau membuat teman baru hari ini?</string>
+    <string name="assistant_need_help">Butuh bantuan? Pilih karakter untuk mulai, atau tekan Panduan untuk melihatnya lagi.</string>
+    <string name="assistant_guide_choose">Langkah 1: Di layar utama, pilih Create untuk membuka daftar karakter.</string>
+    <string name="assistant_guide_customize">Langkah 2: Pilih karakter yang kamu suka, lalu ubah bagian tubuh, warna, dan aksesori.</string>
+    <string name="assistant_guide_save">Langkah 3: Tekan Done untuk menyimpan karya. Setelah itu kamu dapat melihatnya, menambahkan latar, dan membagikannya.</string>
 </resources>

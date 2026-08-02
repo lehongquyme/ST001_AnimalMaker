@@ -32,7 +32,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent">
 
-                <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+                <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/txtTitle"
                     style="@style/single_marquee"
                     android:layout_width="match_parent"

@@ -76,7 +76,7 @@
             android:scaleType="centerCrop" />
 
         <!--        drawView-->
-        <com.tq.accendlab.lionandfriends.maker.core.custom.DrawView
+        <com.tqascend.lionandfriends.maker.core.custom.DrawView
             android:id="@+id/drawView"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

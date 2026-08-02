@@ -119,4 +119,15 @@
     <string name="speech">Fala</string>
     <string name="background">Plano de fundo</string>
     <string name="sticker">Adesivo</string>
+    <string name="assistant_mascot_description">O ursinho assistente está acenando</string>
+    <string name="assistant_close">Fechar assistente</string>
+    <string name="assistant_guide_button">Ensine-me</string>
+    <string name="assistant_next_button">Próximo</string>
+    <string name="assistant_done_button">Entendi</string>
+    <string name="assistant_first_welcome">Boas-vindas ao %1$s! Sou o Ursinho, seu assistente offline. Vou mostrar como criar um adorável amigo animal!</string>
+    <string name="assistant_welcome_back">Boas-vindas de volta ao %1$s! Vamos criar um novo amigo hoje?</string>
+    <string name="assistant_need_help">Precisa de ajuda? Escolha um personagem ou toque em Guia para ver novamente.</string>
+    <string name="assistant_guide_choose">Passo 1: Na tela inicial, escolha Create para abrir a lista de personagens.</string>
+    <string name="assistant_guide_customize">Passo 2: Escolha seu personagem e altere suas partes, cores e acessórios.</string>
+    <string name="assistant_guide_save">Passo 3: Toque em Done para salvar sua criação. Depois, você pode vê-la, adicionar um fundo e compartilhá-la.</string>
 </resources>

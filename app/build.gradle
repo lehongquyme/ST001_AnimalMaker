@@ -9,22 +9,45 @@ plugins {
     id 'kotlin-parcelize'
 }
 
+def signingPropertiesFile = rootProject.file("keystore.properties")
+def signingProperties = new Properties()
+if (signingPropertiesFile.exists()) {
+    signingPropertiesFile.withInputStream { signingProperties.load(it) }
+}
+
+def hasReleaseSigning = ["storeFile", "storePassword", "alias", "keyPassword"].every {
+    signingProperties.getProperty(it)?.trim()
+}
+def releaseVersionCode = (signingProperties.getProperty("versionCode") ?: "7").toInteger()
+def releaseVersionName = signingProperties.getProperty("versionName") ?: "1.0.6"
+
 android {
-    namespace 'com.tq.accendlab.lionandfriends.maker'
+    namespace 'com.tqascend.lionandfriends.maker'
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId "com.tq.accendlab.lionandfriends.maker"
+        applicationId "com.tqascend.lionandfriends.maker"
         minSdk 24
         targetSdk 36
-        versionCode 1
-        versionName "1.0.0"
+        versionCode releaseVersionCode
+        versionName releaseVersionName
 
         testInstrumentationRunner= "androidx.test.runner.AndroidJUnitRunner"
         def formattedDate = new Date().format('MM.dd.yyyy')
         archivesBaseName = "LionAndFriends_Animal_Maker_v${versionName}_${formattedDate}"
+    }
+
+    signingConfigs {
+        release {
+            if (hasReleaseSigning) {
+                storeFile rootProject.file(signingProperties.getProperty("storeFile"))
+                storePassword signingProperties.getProperty("storePassword")
+                keyAlias signingProperties.getProperty("alias")
+                keyPassword signingProperties.getProperty("keyPassword")
+            }
+        }
     }
 
     buildTypes {
@@ -32,7 +55,7 @@ android {
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.debug
+            signingConfig hasReleaseSigning ? signingConfigs.release : signingConfigs.debug
             firebaseCrashlytics {
                 mappingFileUploadEnabled = false
             }
@@ -45,7 +68,8 @@ android {
     }
     bundle {
         language {
-            enableSplit = false
+            // Chỉ giao ngôn ngữ phù hợp với thiết bị thay vì đóng gói tất cả.
+            enableSplit = true
         }
         density {
             enableSplit = true

@@ -119,4 +119,15 @@
     <string name="speech">Voz</string>
     <string name="background">Fondo</string>
     <string name="sticker">Pegatina</string>
+    <string name="assistant_mascot_description">El osito asistente está saludando</string>
+    <string name="assistant_close">Cerrar asistente</string>
+    <string name="assistant_guide_button">Enséñame</string>
+    <string name="assistant_next_button">Siguiente</string>
+    <string name="assistant_done_button">Entendido</string>
+    <string name="assistant_first_welcome">¡Bienvenido a %1$s! Soy tu pequeño asistente sin conexión. ¡Te enseñaré a crear un adorable amigo animal!</string>
+    <string name="assistant_welcome_back">¡Bienvenido de nuevo a %1$s! ¿Creamos hoy un nuevo amigo?</string>
+    <string name="assistant_need_help">¿Necesitas ayuda? Elige un personaje o pulsa Guía para verla de nuevo.</string>
+    <string name="assistant_guide_choose">Paso 1: En la pantalla principal, elige Create para abrir la lista de personajes.</string>
+    <string name="assistant_guide_customize">Paso 2: Elige tu personaje y cambia sus partes, colores y accesorios.</string>
+    <string name="assistant_guide_save">Paso 3: Pulsa Done para guardar tu creación. Después puedes verla, añadir un fondo y compartirla.</string>
 </resources>

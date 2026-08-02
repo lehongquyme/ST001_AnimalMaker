@@ -107,16 +107,23 @@
         </LinearLayout>
 
     </LinearLayout>
+    <FrameLayout
+        android:id="@+id/native_ads"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/cvType">
 
+        <include layout="@layout/ads_shimmer_small" />
+    </FrameLayout>
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycleAvatar"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginHorizontal="10dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="5dp"
         app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/cvType"
+        app:layout_constraintTop_toBottomOf="@id/native_ads"
         app:spanCount="2"
         tools:itemCount="9"
         tools:listitem="@layout/item_my_album" />
@@ -126,11 +133,11 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginHorizontal="10dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="5dp"
         android:visibility="gone"
         app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/cvType"
+        app:layout_constraintTop_toBottomOf="@id/native_ads"
         tools:itemCount="9"
         tools:listitem="@layout/item_my_design" />
 
@@ -148,7 +155,7 @@
         app:layout_constraintBottom_toTopOf="@+id/lnlBottom"
         app:layout_constraintEnd_toEndOf="@+id/recycleAvatar"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/cvType" />
+        app:layout_constraintTop_toBottomOf="@+id/native_ads" />
 
 
     <!--    lnlBottom-->

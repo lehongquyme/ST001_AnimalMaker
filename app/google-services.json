@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:702464302976:android:e03b796d29a672fc56ab65",
+        "mobilesdk_app_id": "1:702464302976:android:907eeb9e1b1bd84556ab65",
         "android_client_info": {
-          "package_name": "com.tq.accendlab.lionandfriends.maker"
+          "package_name": "com.tqascend.lionandfriends.maker"
         }
       },
       "oauth_client": [],

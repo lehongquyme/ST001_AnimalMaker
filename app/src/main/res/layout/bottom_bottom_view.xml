@@ -7,7 +7,7 @@
     app:cardCornerRadius="100dp"
     app:cardElevation="100dp">
 
-    <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+    <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

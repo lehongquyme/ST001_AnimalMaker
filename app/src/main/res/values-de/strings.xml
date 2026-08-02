@@ -119,4 +119,15 @@
     <string name="speech">Sprache</string>
     <string name="background">Hintergrund</string>
     <string name="sticker">Sticker</string>
+    <string name="assistant_mascot_description">Der kleine Bär winkt</string>
+    <string name="assistant_close">Assistent schließen</string>
+    <string name="assistant_guide_button">Anleitung zeigen</string>
+    <string name="assistant_next_button">Weiter</string>
+    <string name="assistant_done_button">Verstanden</string>
+    <string name="assistant_first_welcome">Willkommen bei %1$s! Ich bin dein kleiner Offline-Assistent. Ich zeige dir, wie du einen niedlichen Tierfreund erstellst!</string>
+    <string name="assistant_welcome_back">Willkommen zurück bei %1$s! Erstellen wir heute einen neuen Freund?</string>
+    <string name="assistant_need_help">Brauchst du Hilfe? Wähle eine Figur oder tippe auf Anleitung.</string>
+    <string name="assistant_guide_choose">Schritt 1: Wähle auf dem Startbildschirm Create, um die Figurenliste zu öffnen.</string>
+    <string name="assistant_guide_customize">Schritt 2: Wähle eine Figur und ändere Körperteile, Farben und Accessoires.</string>
+    <string name="assistant_guide_save">Schritt 3: Tippe auf Done, um dein Werk zu speichern. Danach kannst du es ansehen, einen Hintergrund hinzufügen und teilen.</string>
 </resources>

@@ -1,5 +1,16 @@
 <resources>
-    <string name="app_name">LionAndFriends: Animal Maker</string>
+    <string name="app_name">Lion And Friends</string>
+    <string name="assistant_mascot_description">Chú gấu trợ lý đang vẫy tay</string>
+    <string name="assistant_close">Đóng trợ lý</string>
+    <string name="assistant_guide_button">Hướng dẫn mình</string>
+    <string name="assistant_next_button">Tiếp theo</string>
+    <string name="assistant_done_button">Đã hiểu</string>
+    <string name="assistant_first_welcome">Chào mừng đến với %1$s! Mình là Gấu nhỏ, trợ lý offline của bạn. Mình sẽ chỉ cho bạn cách tạo một người bạn động vật thật đáng yêu nhé!</string>
+    <string name="assistant_welcome_back">Chào mừng trở lại với %1$s! Hôm nay mình cùng tạo thêm một người bạn mới nhé?</string>
+    <string name="assistant_need_help">Bạn cần giúp gì không? Hãy chọn một nhân vật để bắt đầu, hoặc nhấn Hướng dẫn nếu bạn muốn mình chỉ lại nhé!</string>
+    <string name="assistant_guide_choose">Bước 1: Ở màn hình chính, chọn Create để mở danh sách nhân vật.</string>
+    <string name="assistant_guide_customize">Bước 2: Chọn nhân vật bạn thích, sau đó thay đổi từng bộ phận, màu sắc và phụ kiện.</string>
+    <string name="assistant_guide_save">Bước 3: Nhấn Done để lưu tác phẩm. Bạn có thể xem lại, thêm nền và chia sẻ sau đó.</string>
     <string name="next">\u00A0Next\u00A0</string>
     <string name="language">Language</string>
     <string name="title_1">Create Different Styles However you like</string>

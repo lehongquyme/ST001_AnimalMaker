@@ -36,7 +36,7 @@
 <!--        B6C62C-->
 <!--        B0C30E-->
 <!--        3D420C-->
-        <com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+        <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
             android:id="@+id/tvLang"
             style="@style/single_marquee"
             android:layout_width="0dp"

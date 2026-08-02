@@ -119,4 +119,15 @@
     <string name="speech">आवाज़</string>
     <string name="background">पृष्ठभूमि</string>
     <string name="sticker">स्टिकर</string>
+    <string name="assistant_mascot_description">सहायक भालू हाथ हिला रहा है</string>
+    <string name="assistant_close">सहायक बंद करें</string>
+    <string name="assistant_guide_button">मुझे सिखाएँ</string>
+    <string name="assistant_next_button">अगला</string>
+    <string name="assistant_done_button">समझ गया</string>
+    <string name="assistant_first_welcome">%1$s में आपका स्वागत है! मैं आपका छोटा ऑफलाइन सहायक हूँ। मैं आपको प्यारा पशु मित्र बनाना सिखाऊँगा!</string>
+    <string name="assistant_welcome_back">%1$s में आपका फिर से स्वागत है! क्या आज एक नया मित्र बनाएँ?</string>
+    <string name="assistant_need_help">क्या आपको मदद चाहिए? कोई पात्र चुनें या मार्गदर्शन फिर से देखने के लिए गाइड दबाएँ।</string>
+    <string name="assistant_guide_choose">चरण 1: मुख्य स्क्रीन पर पात्रों की सूची खोलने के लिए Create चुनें।</string>
+    <string name="assistant_guide_customize">चरण 2: अपनी पसंद का पात्र चुनें और उसके अंग, रंग तथा सहायक वस्तुएँ बदलें।</string>
+    <string name="assistant_guide_save">चरण 3: अपनी रचना सहेजने के लिए Done दबाएँ। फिर आप उसे देख, पृष्ठभूमि जोड़ और साझा कर सकते हैं।</string>
 </resources>
