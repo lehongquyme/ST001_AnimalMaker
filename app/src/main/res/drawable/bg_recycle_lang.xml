@@ -5,13 +5,13 @@
     <solid android:color="#F7F0B6" /> <!-- vàng -->
 
     <stroke
-        android:width="3.9dp"
+        android:width="@dimen/dimension_3_9"
         android:color="#452C17"/> <!-- nâu -->
 
     <corners
-        android:topLeftRadius="0dp"
-        android:topRightRadius="0dp"
-        android:bottomLeftRadius="10dp"
-        android:bottomRightRadius="10dp" />
+        android:topLeftRadius="@dimen/dimension_0"
+        android:topRightRadius="@dimen/dimension_0"
+        android:bottomLeftRadius="@dimen/dimension_10"
+        android:bottomRightRadius="@dimen/dimension_10" />
 
 </shape>

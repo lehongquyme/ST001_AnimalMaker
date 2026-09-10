@@ -1,7 +1,7 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
-    android:width="267dp"
-    android:height="23dp"
+    android:width="@dimen/dimension_267"
+    android:height="@dimen/dimension_23"
     android:viewportWidth="267"
     android:viewportHeight="23">
     <path

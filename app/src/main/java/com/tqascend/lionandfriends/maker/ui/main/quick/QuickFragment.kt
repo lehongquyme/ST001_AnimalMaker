@@ -19,6 +19,7 @@ import com.tqascend.lionandfriends.maker.core.extention.showInter
 import com.tqascend.lionandfriends.maker.core.extention.showReward
 import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
 import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
+import com.tqascend.lionandfriends.maker.core.extention.showReward1
 import com.tqascend.lionandfriends.maker.databinding.FragmentQuickBinding
 import com.tqascend.lionandfriends.maker.ui.main.customize.CustomizeFragment
 import com.tqascend.lionandfriends.maker.utils.BlockableFrameLayout
@@ -52,7 +53,7 @@ class QuickFragment : BaseFragment<FragmentQuickBinding, QuickViewModel>(
                     savedSelections = item.selections
                 )
 
-                showReward {
+                showReward1 {
                     findNavController().navigate(R.id.action_quick_to_custom, args)
                 }
             }}
@@ -148,9 +149,8 @@ class QuickFragment : BaseFragment<FragmentQuickBinding, QuickViewModel>(
                 }
                 launch {
                     viewModel.readyKey.collect { key ->
-                        // Luôn notify holder sau khi bitmap hoàn tất. Khi offline,
-                        // submitList đơn thuần không đủ vì DiffUtil thấy model
-                        // không đổi và sẽ không bind lại item đang hiện loading.
+                        // Wait for ListAdapter to finish applying its diff before
+                        // rebinding the completed preview's holder.
                         adapter.submitList(viewModel.visibleItems()) {
                             adapter.notifyKeyReady(key)
                         }

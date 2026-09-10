@@ -816,7 +816,7 @@ class AddCharacterFragment : BaseFragment<FragmentAddCharacterBinding, AddCharac
                 hideLoadingSafe()
 
                 if (savedImagePath != null) {
-                    showReward {
+                    showInter {
                     findNavController().navigate(
                         R.id.action_addCharacterFragment_to_viewImageFragment,
                         Bundle().apply {

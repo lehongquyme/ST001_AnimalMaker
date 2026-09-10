@@ -26,6 +26,7 @@ import com.tqascend.lionandfriends.maker.core.extention.setImageActionBar
 import com.tqascend.lionandfriends.maker.core.extention.setTextActionBar
 import com.tqascend.lionandfriends.maker.core.extention.showInter
 import com.tqascend.lionandfriends.maker.core.extention.showReward
+import com.tqascend.lionandfriends.maker.core.extention.showReward1
 import com.tqascend.lionandfriends.maker.core.helper.BitmapHelper
 import com.tqascend.lionandfriends.maker.databinding.FragmentRandomBinding
 import com.tqascend.lionandfriends.maker.ui.main.cosplay.CosplayViewModel
@@ -112,7 +113,7 @@ class RandomFragment : BaseFragment<FragmentRandomBinding, RandomViewModel>(
                }
             }
             random.onClick {
-                showReward {
+                showReward1 {
                     val isOnline = isNetworkConnected(requireContext()) && isInternetAvailable(requireContext())
                     viewModel.randomize(isOnline = isOnline)
                 }
@@ -132,7 +133,7 @@ class RandomFragment : BaseFragment<FragmentRandomBinding, RandomViewModel>(
                     isEdit = false,
                     savedSelections = item.selections
                 )
-              showReward {
+              showInter {
                   findNavController().navigate(R.id.action_random_to_custom, args)
               }
             }

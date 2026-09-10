@@ -7,8 +7,8 @@
 <!--        android:angle="0"/>-->
 <!--</shape>-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-android:width="38dp"
-android:height="38dp"
+android:width="@dimen/dimension_38"
+android:height="@dimen/dimension_38"
 android:viewportWidth="38"
 android:viewportHeight="38">
 <path

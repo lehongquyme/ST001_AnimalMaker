@@ -13,36 +13,36 @@
         <TextView
             style="@style/AppTheme.Ads2" />
         <ImageView
-            android:layout_marginTop="10dp"
-            android:layout_marginEnd="10dp"
+            android:layout_marginTop="@dimen/dimension_10"
+            android:layout_marginEnd="@dimen/dimension_10"
             android:layout_gravity="center_vertical"
             android:id="@+id/iv_down"
             android:layout_alignParentRight="true"
             android:src="@drawable/ic_down"
-            android:layout_width="31dp"
-            android:layout_height="31dp"/>
+            android:layout_width="@dimen/dimension_31"
+            android:layout_height="@dimen/dimension_31"/>
         <LinearLayout
             android:layout_width="fill_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
             <ImageView
-                android:layout_marginVertical="5dp"
+                android:layout_marginVertical="@dimen/dimension_5"
                 android:layout_gravity="center_horizontal"
                 android:id="@+id/ad_app_icon"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
+                android:layout_width="@dimen/dimension_50"
+                android:layout_height="@dimen/dimension_50"
                 android:adjustViewBounds="true"
                 android:src="@color/color_app" />
             <LinearLayout
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
-                android:paddingStart="5dp"
-                android:paddingTop="5dp"
-                android:paddingEnd="5dp"
-                android:paddingBottom="5dp">
+                android:paddingStart="@dimen/dimension_5"
+                android:paddingTop="@dimen/dimension_5"
+                android:paddingEnd="@dimen/dimension_5"
+                android:paddingBottom="@dimen/dimension_5">
                 <LinearLayout
-                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginHorizontal="@dimen/dimension_10"
                     android:layout_weight="1"
                     android:layout_width="fill_parent"
                     android:layout_height="wrap_content"
@@ -56,7 +56,7 @@
                         android:maxLines="2"
                         android:text="xxx"
                         android:textColor="@color/black"
-                        android:textSize="12sp"
+                        android:textSize="@dimen/text_size_12"
                         android:textStyle="normal" />
                     <LinearLayout
                         android:orientation="horizontal"
@@ -76,20 +76,20 @@
                 </LinearLayout>
             </LinearLayout>
             <LinearLayout
-                android:layout_marginHorizontal="10dp"
-                android:layout_marginTop="5dp"
+                android:layout_marginHorizontal="@dimen/dimension_10"
+                android:layout_marginTop="@dimen/dimension_5"
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal">
                 <TextView
                     android:gravity="center_horizontal"
-                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginHorizontal="@dimen/dimension_8"
                     android:text=""
                     android:id="@+id/ad_body"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:textColor="@color/native_text_body"
-                    android:textSize="12sp" />
+                    android:textSize="@dimen/text_size_12" />
 
             </LinearLayout>
             <RelativeLayout
@@ -99,7 +99,7 @@
                 <com.google.android.gms.ads.nativead.MediaView
                     android:id="@+id/ad_media"
                     android:layout_width="fill_parent"
-                    android:layout_height="120dp"
+                    android:layout_height="@dimen/dimension_120"
                     android:layout_gravity="center_horizontal"
                     android:layout_marginTop="@dimen/_5sdp"
                     android:layout_weight="1"
@@ -114,9 +114,9 @@
                     android:id="@+id/ad_call_to_action"
                     android:layout_width="fill_parent"
                     android:layout_weight="1"
-                    android:layout_height="40dp"
-                    android:layout_marginHorizontal="10dp"
-                    android:layout_marginVertical="10dp"
+                    android:layout_height="@dimen/dimension_32_"
+                    android:layout_marginHorizontal="@dimen/dimension_10"
+                    android:layout_marginVertical="@dimen/dimension_10"
                     android:background="@drawable/bg_frame_permission"
                     android:gravity="center"
                     android:text="Install"

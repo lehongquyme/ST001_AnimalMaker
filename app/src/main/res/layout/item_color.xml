@@ -4,13 +4,13 @@
     android:layout_width="wrap_content"
     android:layout_height="match_parent"
     android:gravity="center"
-    android:layout_marginEnd="3dp"
+    android:layout_marginEnd="@dimen/dimension_3"
     >
 
 
     <View
         android:id="@+id/viewColor"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="match_parent"
         android:background="@drawable/circle_color"
         app:layout_constraintTop_toTopOf="parent"
@@ -20,11 +20,11 @@
     <View
         android:id="@+id/colorSelected"
         android:visibility="gone"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="match_parent"
-        android:layout_margin="2dp"
+        android:layout_margin="@dimen/dimension_2"
         android:background="@drawable/foreground_color_item"
-        android:elevation="2dp"
+        android:elevation="@dimen/dimension_2"
         app:layout_constraintBottom_toBottomOf="@+id/viewColor"
         app:layout_constraintDimensionRatio="1:1"
         app:layout_constraintStart_toStartOf="@+id/viewColor"

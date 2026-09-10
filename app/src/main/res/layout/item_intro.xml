@@ -7,11 +7,11 @@
     <ImageView
         android:id="@+id/imvImage"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
+        android:layout_height="@dimen/dimension_0"
         android:scaleType="fitXY"
         android:src="@drawable/img_intro1"
         app:layout_constraintBottom_toBottomOf="parent"
-        android:layout_marginBottom="0dp"
+        android:layout_marginBottom="@dimen/dimension_0"
         app:layout_constraintTop_toTopOf="parent" />
 
 <!--    <TextView-->

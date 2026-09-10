@@ -25,22 +25,22 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/constraintLayout"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
+        android:layout_height="@dimen/dimension_0"
         android:layout_gravity="bottom"
         android:clipChildren="false"
         android:clipToPadding="false"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/layoutActionBar"
         app:layout_constraintVertical_bias="1.0"
-        tools:layout_editor_absoluteX="0dp">
+        tools:layout_editor_absoluteX="@dimen/dimension_0">
 
         <FrameLayout
             android:id="@+id/rlCharacter"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:elevation="1dp"
+            android:layout_width="@dimen/dimension_0"
+            android:layout_height="@dimen/dimension_0"
+            android:elevation="@dimen/dimension_1"
 
-            android:layout_marginVertical="5dp"
+            android:layout_marginVertical="@dimen/dimension_5"
             android:background="@android:color/transparent"
             app:layout_constraintBottom_toTopOf="@+id/frame_rando_all"
             app:layout_constraintDimensionRatio="1:1"
@@ -52,7 +52,7 @@
             android:layout_height="wrap_content"
             android:clipChildren="false"
             android:clipToPadding="false"
-            android:elevation="2dp"
+            android:elevation="@dimen/dimension_2"
             app:layout_constraintBottom_toBottomOf="@+id/rlCharacter"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="@+id/rlCharacter">
@@ -61,23 +61,23 @@
                 android:id="@+id/tvPercent"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:elevation="8dp"
+                android:layout_marginTop="@dimen/dimension_10"
+                android:elevation="@dimen/dimension_8"
                 android:fontFamily="@font/baloo2_bold"
                 android:text="0%"
                 android:textColor="@color/white"
-                android:textSize="16sp"
+                android:textSize="@dimen/text_size_16"
                 app:layout_constraintEnd_toEndOf="@+id/layoutProgress"
                 app:layout_constraintStart_toStartOf="@+id/layoutProgress"
                 app:layout_constraintTop_toBottomOf="@+id/layoutProgress" />
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/layoutProgress"
-                android:layout_width="31dp"
-                android:layout_height="0dp"
-                android:layout_marginVertical="15dp"
-                android:layout_marginEnd="13dp"
-                android:elevation="8dp"
+                android:layout_width="@dimen/dimension_31"
+                android:layout_height="@dimen/dimension_0"
+                android:layout_marginVertical="@dimen/dimension_15"
+                android:layout_marginEnd="@dimen/dimension_13"
+                android:elevation="@dimen/dimension_8"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintDimensionRatio="0.31:2.09"
                 app:layout_constraintEnd_toEndOf="parent">
@@ -86,9 +86,9 @@
                 <!-- 1. Track nền cam - elevation thấp nhất -->
                 <ImageView
                     android:id="@+id/progressTrack"
-                    android:layout_width="12dp"
-                    android:layout_height="0dp"
-                    android:elevation="0dp"
+                    android:layout_width="@dimen/dimension_12"
+                    android:layout_height="@dimen/dimension_0"
+                    android:elevation="@dimen/dimension_0"
                     android:scaleType="fitXY"
                     android:src="@drawable/bg_progress_track"
                     app:layout_constraintBottom_toBottomOf="parent"
@@ -100,10 +100,10 @@
                 <!-- 2. Fill tím rectangle - trượt từ dưới lên -->
                 <ImageView
                     android:id="@+id/progressFill"
-                    android:layout_width="10dp"
-                    android:layout_height="0dp"
-                    android:layout_marginBottom="8dp"
-                    android:elevation="1dp"
+                    android:layout_width="@dimen/dimension_10"
+                    android:layout_height="@dimen/dimension_0"
+                    android:layout_marginBottom="@dimen/dimension_8"
+                    android:elevation="@dimen/dimension_1"
                     android:scaleType="fitXY"
                     android:scaleY="0"
                     android:src="@drawable/bg_progress_match"
@@ -115,13 +115,13 @@
                 <!-- 3. Bottom cố định ở đáy - đè lên fill -->
                 <ImageView
                     android:id="@+id/progressTrackBottom"
-                    android:layout_width="10dp"
+                    android:layout_width="@dimen/dimension_10"
                     android:layout_height="wrap_content"
                     android:adjustViewBounds="true"
-                    android:elevation="2dp"
+                    android:elevation="@dimen/dimension_2"
                     android:scaleType="fitXY"
                     android:src="@drawable/ic_progress_track_bottom"
-                    android:translationY="-2dp"
+                    android:translationY="@dimen/dimension_2_"
                     app:layout_constraintBottom_toBottomOf="@id/progressTrack"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent" />
@@ -129,11 +129,11 @@
                 <!-- 4. Sao - elevation cao nhất, bám đỉnh fill -->
                 <ImageView
                     android:id="@+id/imgStar"
-                    android:layout_width="28dp"
-                    android:layout_height="28dp"
-                    android:elevation="3dp"
+                    android:layout_width="@dimen/dimension_28"
+                    android:layout_height="@dimen/dimension_28"
+                    android:elevation="@dimen/dimension_3"
                     android:src="@drawable/ic_star"
-                    android:translationY="10dp"
+                    android:translationY="@dimen/dimension_10"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent" />
@@ -145,9 +145,9 @@
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/frame_rando_all"
-            android:layout_width="0dp"
-            android:elevation="2dp"
-            android:layout_height="0dp"
+            android:layout_width="@dimen/dimension_0"
+            android:elevation="@dimen/dimension_2"
+            android:layout_height="@dimen/dimension_0"
             android:background="@color/app_color8"
             app:layout_constraintBottom_toTopOf="@+id/frameLayer"
             app:layout_constraintDimensionRatio="3.6:0.4"
@@ -157,10 +157,10 @@
             <!-- Icon mở màu — click để hiện rcvColor -->
             <ImageView
                 android:id="@+id/imgChangColor"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_marginVertical="2dp"
-                android:layout_marginStart="16dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
+                android:layout_marginVertical="@dimen/dimension_2"
+                android:layout_marginStart="@dimen/dimension_16"
                 android:src="@drawable/ic_color_show"
                 android:clickable="true"
                 android:focusable="true"
@@ -172,21 +172,21 @@
 
             <!-- Container màu ở giữa — y hệt llColor trong Activity -->
             <androidx.constraintlayout.widget.ConstraintLayout
-                android:elevation="1dp"
+                android:elevation="@dimen/dimension_1"
                 android:id="@+id/llColor"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_marginHorizontal="10dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
+                android:layout_marginHorizontal="@dimen/dimension_10"
                 app:layout_constraintBottom_toBottomOf="@+id/imgChangColor"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/imgChangColor"
                 app:layout_constraintTop_toTopOf="@+id/imgChangColor">
                 <com.google.android.material.card.MaterialCardView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    app:strokeWidth="1.2dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
+                    app:strokeWidth="@dimen/dimension_1_2"
                     app:strokeColor="@color/app_color"
-                    app:cardCornerRadius="16dp"
+                    app:cardCornerRadius="@dimen/dimension_16"
                     app:cardBackgroundColor="@color/app_color2"
                     app:layout_constraintStart_toStartOf="@+id/cardColor"
                     app:layout_constraintTop_toTopOf="@+id/cardColor"
@@ -195,10 +195,10 @@
                     <com.google.android.material.card.MaterialCardView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
-                        android:layout_marginBottom="4dp"
+                        android:layout_marginBottom="@dimen/dimension_4"
                         app:cardBackgroundColor="@color/app_color11"
-                        app:cardCornerRadius="16dp"
-                        app:strokeWidth="0dp"/>
+                        app:cardCornerRadius="@dimen/dimension_16"
+                        app:strokeWidth="@dimen/dimension_0"/>
 
 
 
@@ -207,8 +207,8 @@
                     android:id="@+id/cardColor"
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"
-                    app:cardCornerRadius="0dp"
-                    app:strokeWidth="0dp"
+                    app:cardCornerRadius="@dimen/dimension_0"
+                    app:strokeWidth="@dimen/dimension_0"
                     app:cardBackgroundColor="@color/transparent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
@@ -217,15 +217,15 @@
                     <RelativeLayout
                         android:layout_width="wrap_content"
                         android:layout_height="match_parent"
-                        android:layout_marginEnd="30dp"
-                        android:layout_marginVertical="8dp">
+                        android:layout_marginEnd="@dimen/dimension_30"
+                        android:layout_marginVertical="@dimen/dimension_8">
 
                         <androidx.recyclerview.widget.RecyclerView
                             android:id="@+id/rcvColor"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_centerInParent="true"
-                            android:layout_marginStart="12dp"
+                            android:layout_marginStart="@dimen/dimension_12"
                             android:clipToPadding="false"
                             android:orientation="horizontal"
                             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
@@ -236,11 +236,11 @@
                     <!-- imvEndColor — đóng llColor -->
                     <ImageView
                         android:id="@+id/end"
-                        android:layout_width="20dp"
-                        android:layout_height="20dp"
+                        android:layout_width="@dimen/dimension_20"
+                        android:layout_height="@dimen/dimension_20"
                         android:layout_gravity="end|center_vertical"
-                        android:layout_marginEnd="8dp"
-                        android:elevation="3dp"
+                        android:layout_marginEnd="@dimen/dimension_8"
+                        android:elevation="@dimen/dimension_3"
                         android:adjustViewBounds="true"
                         android:src="@drawable/img_end_color"
                         android:scaleType="centerInside"
@@ -258,7 +258,7 @@
         <FrameLayout
             android:id="@+id/frameLayer"
             android:layout_width="match_parent"
-            android:layout_height="0dp"
+            android:layout_height="@dimen/dimension_0"
             android:background="@drawable/img_bg_layer"
             app:layout_constraintBottom_toTopOf="@+id/rcvNav"
             app:layout_constraintHeight_percent="0.3">
@@ -267,9 +267,9 @@
                 android:id="@+id/rcvPart"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:elevation="1dp"
-                android:paddingHorizontal="12dp"
-                android:paddingTop="12dp"
+                android:elevation="@dimen/dimension_1"
+                android:paddingHorizontal="@dimen/dimension_12"
+                android:paddingTop="@dimen/dimension_12"
                 app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
                 app:spanCount="5"
                 tools:itemCount="40"
@@ -279,14 +279,14 @@
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rcvNav"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
+            android:layout_width="@dimen/dimension_0"
+            android:layout_height="@dimen/dimension_0"
             android:background="@drawable/bg_nav_custom"
             android:clipToPadding="false"
-            android:elevation="1dp"
+            android:elevation="@dimen/dimension_1"
             android:orientation="horizontal"
-            android:paddingHorizontal="16dp"
-            android:paddingVertical="5dp"
+            android:paddingHorizontal="@dimen/dimension_16"
+            android:paddingVertical="@dimen/dimension_5"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintDimensionRatio="3.6:0.58"
@@ -297,16 +297,16 @@
     </androidx.constraintlayout.widget.ConstraintLayout>
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/materialSmall"
-        android:layout_width="84dp"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="20dp"
+        android:layout_width="@dimen/dimension_84"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginHorizontal="@dimen/dimension_20"
         app:cardBackgroundColor="@color/app_color12"
-        app:cardCornerRadius="5dp"
+        app:cardCornerRadius="@dimen/dimension_5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintDimensionRatio="1:1"
         app:layout_constraintTop_toBottomOf="@id/layoutActionBar"
         app:strokeColor="@color/app_color"
-        app:strokeWidth="0.9dp">
+        app:strokeWidth="@dimen/dimension_0_9">
 
 
 
@@ -315,9 +315,9 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             app:cardBackgroundColor="@color/transparent"
-            app:cardCornerRadius="5dp"
-            android:layout_margin="3dp"
-            app:cardElevation="0dp">
+            app:cardCornerRadius="@dimen/dimension_5"
+            android:layout_margin="@dimen/dimension_3"
+            app:cardElevation="@dimen/dimension_0">
             <!--            imvImage-->
             <androidx.appcompat.widget.AppCompatImageView
                 android:id="@+id/imvImage2"
@@ -344,15 +344,15 @@
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/materialBig"
             android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginHorizontal="20dp"
+            android:layout_height="@dimen/dimension_0"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             app:cardBackgroundColor="@color/app_color12"
-            app:cardCornerRadius="20dp"
+            app:cardCornerRadius="@dimen/dimension_20"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintDimensionRatio="1:1"
             app:layout_constraintTop_toTopOf="parent"
             app:strokeColor="@color/app_color"
-            app:strokeWidth="2dp">
+            app:strokeWidth="@dimen/dimension_2">
 
 
 
@@ -361,9 +361,9 @@
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     app:cardBackgroundColor="@color/transparent"
-                    app:cardCornerRadius="20dp"
-                    android:layout_margin="10dp"
-                    app:cardElevation="0dp">
+                    app:cardCornerRadius="@dimen/dimension_20"
+                    android:layout_margin="@dimen/dimension_10"
+                    app:cardElevation="@dimen/dimension_0">
                     <!--            imvImage-->
                     <androidx.appcompat.widget.AppCompatImageView
                         android:id="@+id/imvImage"
@@ -380,13 +380,13 @@
         </com.google.android.material.card.MaterialCardView>
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/close"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:layout_width="@dimen/dimension_36"
+            android:layout_height="@dimen/dimension_36"
             android:src="@drawable/ic_close_guide"
             app:layout_constraintTop_toBottomOf="@+id/materialBig"
             app:layout_constraintStart_toStartOf="@+id/materialBig"
             app:layout_constraintEnd_toEndOf="@+id/materialBig"
-            android:layout_marginTop="20dp" />
+            android:layout_marginTop="@dimen/dimension_20" />
     </androidx.constraintlayout.widget.ConstraintLayout>
     <FrameLayout
         android:id="@+id/countDown"
@@ -399,10 +399,10 @@
                 android:id="@+id/tvCountDown"
                 android:layout_gravity="center"
                 android:gravity="center"
-                android:layout_width="50dp"
+                android:layout_width="@dimen/dimension_50"
                 android:layout_height="wrap_content"
                 android:text="3"
-                android:textSize="50sp"
+                android:textSize="@dimen/text_size_50"
                 android:fontFamily="@font/baloo2_bold"
                 android:textColor="@color/app_color5"
                 />
@@ -411,7 +411,7 @@
         android:id="@+id/flNativeCollab"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="100dp"
+        android:elevation="@dimen/dimension_100"
         app:layout_constraintBottom_toBottomOf="parent">
 
     </FrameLayout>

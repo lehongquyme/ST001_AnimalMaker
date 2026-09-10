@@ -20,6 +20,7 @@ import com.tqascend.lionandfriends.maker.core.extention.setTextActionBar
 import com.tqascend.lionandfriends.maker.core.extention.shareApp
 import com.tqascend.lionandfriends.maker.core.extention.showInter
 import com.tqascend.lionandfriends.maker.core.extention.showReward
+import com.tqascend.lionandfriends.maker.core.extention.showReward1
 import com.tqascend.lionandfriends.maker.core.extention.toLangFromSetting
 import com.tqascend.lionandfriends.maker.core.extention.visible
 import com.tqascend.lionandfriends.maker.core.helper.RateHelper
@@ -157,7 +158,7 @@ class SuccessCosplayFragment : BaseFragment<FragmentSuccessCosplayBinding, Succe
 
     private fun FragmentSuccessCosplayBinding.setupNavigationListeners() {
         btnTryAgain.onClick {
-            showReward{
+            showReward1{
                 val cosplayEntry = runCatching {
                     findNavController().getBackStackEntry(R.id.cosplay)
                 }.getOrNull()

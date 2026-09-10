@@ -161,7 +161,7 @@ class ShowFragment : BaseFragment<FragmentShowBinding, ShowViewModel>(
             // Hết giờ → navigate
             binding.actionBar.tvCenter.text = "00:00"
             if (isAdded && !isDetached) {
-                showReward {
+                showInter {
                     navigateToSuccess()
 
                 }
@@ -291,7 +291,7 @@ class ShowFragment : BaseFragment<FragmentShowBinding, ShowViewModel>(
                     popBack()
                 }
             }
-            actionBar.btnActionBarRight.onClick { showReward {
+            actionBar.btnActionBarRight.onClick { showInter {
                 navigateToSuccess()
             } }
 

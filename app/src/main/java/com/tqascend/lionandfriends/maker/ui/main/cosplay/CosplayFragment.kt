@@ -111,7 +111,7 @@ class CosplayFragment : BaseFragment<FragmentCosplayBinding, CosplayViewModel>(
             }}
 
             random.onClick {
-                showReward{
+                showInter{
                     val isOnline = isNetworkConnected(requireContext()) && isInternetAvailable(requireContext())
                     viewModel.randomize(isOnline = isOnline)
                 }
@@ -142,7 +142,7 @@ class CosplayFragment : BaseFragment<FragmentCosplayBinding, CosplayViewModel>(
                     targetSelections = item.selections
                 )
 
-                showReward {
+                showInter {
                     findNavController().navigate(R.id.action_cosplay_to_show, args)
                 }
             }

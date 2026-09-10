@@ -87,7 +87,7 @@ class LanguageFragment : BaseFragment<FragmentLanguageBinding, LanguageViewModel
 
         val list = viewModel.languageList.value
         if (list.isNotEmpty()) {
-            languageAdapter.submitList(list)
+            languageAdapter.submitLanguages(list)
         }
     }
     private fun updateActionBar(isFirst: Boolean) {
@@ -156,7 +156,7 @@ class LanguageFragment : BaseFragment<FragmentLanguageBinding, LanguageViewModel
                 launch {
                     viewModel.languageList.collect { list ->
                         if (list.isNotEmpty()) {
-                            languageAdapter.submitList(list)
+                            languageAdapter.submitLanguages(list)
                         }
                     }
                 }

@@ -11,15 +11,15 @@
         android:background="@color/native_bg_dialog_color"
         android:orientation="vertical">
         <androidx.appcompat.widget.AppCompatButton
-            android:elevation="0dp"
+            android:elevation="@dimen/dimension_0"
             android:id="@+id/ad_call_to_action"
-            android:layout_width="28dp"
-            android:layout_height="28dp"
+            android:layout_width="@dimen/dimension_28"
+            android:layout_height="@dimen/dimension_28"
             android:layout_alignParentTop="true"
             android:layout_alignParentEnd="true"
             android:layout_gravity="top|end"
-            android:layout_marginTop="46dp"
-            android:layout_marginEnd="16dp"
+            android:layout_marginTop="@dimen/dimension_46"
+            android:layout_marginEnd="@dimen/dimension_16"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/ic_close_dialog_native" />
@@ -28,13 +28,13 @@
             style="@style/AppTheme.Ads"
             android:backgroundTint="@color/native_btn_bg" />
         <LinearLayout
-            android:elevation="2dp"
+            android:elevation="@dimen/dimension_2"
             android:layout_width="fill_parent"
             android:layout_height="match_parent"
             android:orientation="vertical">
 
             <LinearLayout
-                android:layout_marginTop="70dp"
+                android:layout_marginTop="@dimen/dimension_70"
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
@@ -64,14 +64,14 @@
                         android:maxLines="2"
                         android:text=""
                         android:textColor="@color/native_text_dialog_color"
-                        android:textSize="12sp"
+                        android:textSize="@dimen/text_size_12"
                         android:textStyle="bold" />
 
 
                     <TextView
                         android:id="@+id/ad_advertiser"
                         android:layout_width="wrap_content"
-                        android:layout_height="0dp"
+                        android:layout_height="@dimen/dimension_0"
                         android:layout_weight="1"
                         android:gravity="bottom"
                         android:lines="1"
@@ -91,19 +91,19 @@
                     android:id="@+id/ad_body"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginHorizontal="@dimen/dimension_20"
                     android:textColor="@color/native_text_dialog_color"
-                    android:textSize="12sp" />
+                    android:textSize="@dimen/text_size_12" />
 
             </LinearLayout>
 
             <com.google.android.gms.ads.nativead.MediaView
                 android:id="@+id/ad_media"
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
+                android:layout_height="@dimen/dimension_0"
                 android:layout_gravity="center_horizontal"
-                android:layout_marginHorizontal="2dp"
-                android:layout_marginVertical="100dp"
+                android:layout_marginHorizontal="@dimen/dimension_2"
+                android:layout_marginVertical="@dimen/dimension_100"
                 android:layout_weight="1"
                 tools:ignore="InefficientWeight" />
 
@@ -112,9 +112,9 @@
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/ad_call_to_action2"
                 android:layout_width="fill_parent"
-                android:layout_height="50dp"
-                android:layout_marginHorizontal="20dp"
-                android:layout_marginVertical="10dp"
+                android:layout_height="@dimen/dimension_50"
+                android:layout_marginHorizontal="@dimen/dimension_20"
+                android:layout_marginVertical="@dimen/dimension_10"
                 android:background="@drawable/bg_frame_permission"
                 android:gravity="center"
                 android:text="Install"

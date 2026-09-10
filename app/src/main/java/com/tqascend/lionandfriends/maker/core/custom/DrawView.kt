@@ -763,7 +763,7 @@ open class DrawView(context: Context, attrs: AttributeSet?, defStyleAttr: Int) :
         icon.y = y
         icon.getMatrix().reset()
         // Thu nhỏ icon xuống 39dp
-        val targetSizePx = dpToPx(35)
+        val targetSizePx = resources.getDimensionPixelSize(R.dimen.dimension_35).toFloat()
         val scaleX = targetSizePx / icon.width
         val scaleY = targetSizePx / icon.height
         val scale = minOf(scaleX, scaleY) // Giữ tỷ lệ aspect ratio

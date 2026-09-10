@@ -7,9 +7,9 @@
     tools:context=".ui.language.LanguageFragment">
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="-30dp"
-        android:layout_marginHorizontal="10dp"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginTop="@dimen/dimension_minus_30"
+        android:layout_marginHorizontal="@dimen/dimension_10"
         app:layout_constraintBottom_toTopOf="@+id/native_ads"
         app:layout_constraintTop_toBottomOf="@+id/layoutTitleLang">
         <androidx.recyclerview.widget.RecyclerView
@@ -17,12 +17,12 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_recycle_lang"
-            android:elevation="1dp"
+            android:elevation="@dimen/dimension_1"
             android:overScrollMode="never"
             tools:itemCount="15"
-            android:paddingHorizontal="10dp"
-            android:paddingTop="45dp"
-            android:paddingBottom="20dp"
+            android:paddingHorizontal="@dimen/dimension_10"
+            android:paddingTop="@dimen/dimension_45"
+            android:paddingBottom="@dimen/dimension_20"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
 
             tools:listitem="@layout/item_language" />
@@ -34,7 +34,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:adjustViewBounds="true"
-        android:elevation="-1dp"
+        android:elevation="@dimen/dimension_1_minus"
         android:src="@drawable/img_bg_lang"
         android:scaleType="fitXY"/>
 
@@ -42,7 +42,7 @@
         android:id="@+id/layoutActionBar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="5dp"
+        android:elevation="@dimen/dimension_5"
         app:layout_constraintTop_toTopOf="parent">
 
         <include
@@ -55,8 +55,8 @@
         android:id="@+id/layoutTitleLang"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="10dp"
-        android:elevation="1dp"
+        android:layout_marginHorizontal="@dimen/dimension_10"
+        android:elevation="@dimen/dimension_1"
         app:layout_constraintTop_toBottomOf="@+id/layoutActionBar">
 
         <include
@@ -66,7 +66,7 @@
 
     <FrameLayout
         android:id="@+id/native_ads"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="wrap_content"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

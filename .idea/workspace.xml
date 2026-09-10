@@ -5,7 +5,147 @@
       <config />
     </shared>
     <layouts>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_1000_stroke_red.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_100_stroke_appcolor.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_100_stroke_red.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_100_stroker_appcolor.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_100linear_stroker_white.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_7_8_stroke_40radius.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_8_color.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_8_color_name.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_8_solid_white.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_8_stroke_orange.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_offline_assistant_bubble.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/bg_offline_assistant_button.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/icon_down.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_avg.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_avg2.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_big.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_collap_avg.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_collap_avg_shimmer.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_collap_banner.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_collap_big.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_small.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_native_small_big.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_avg.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_avg2.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_big.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_collap_native.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_small.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/ads_shimmer_small_big.xml">
         <config>
           <theme>@style/Base.Theme.BaseFragment</theme>
         </config>
@@ -15,7 +155,37 @@
           <theme>@style/Base.Theme.BaseFragment</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_ads_native.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_color_picker.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_create_name.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_add_character.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_choose_pony.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_cosplay.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_home.xml">
         <config>
           <theme>@style/Base.Theme.BaseFragment</theme>
         </config>
@@ -30,6 +200,21 @@
           <theme>@style/Base.Theme.BaseFragment</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_permission.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_quick.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_random.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/item_intro.xml">
         <config>
           <theme>@style/Base.Theme.BaseFragment</theme>
@@ -40,13 +225,34 @@
           <theme>@style/Base.Theme.BaseFragment</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/navigation/nav_graph.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/navigation/nav_main.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/navigation/nav_onboarding.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/navigation/nav_setting.xml">
+        <config>
+          <theme>@style/Base.Theme.BaseFragment</theme>
+        </config>
+      </layout>
     </layouts>
   </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="607160fc-94bc-448f-853a-3e89a2bb2c30" name="Changes" comment="">
+    <list default="true" id="607160fc-94bc-448f-853a-3e89a2bb2c30" name="Changes" comment="update app">
+      <change beforePath="$PROJECT_DIR$/.gradle/8.13/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.13/checksums/checksums.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.13/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.13/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.13/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.13/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.13/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.13/fileHashes/fileHashes.bin" afterDir="false" />
@@ -55,28 +261,11 @@
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/app/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/main/quick/QuickViewModel.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/main/quick/QuickViewModel.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/intro/IntroAdapter.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/intro/IntroAdapter.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/intro/IntroFragment.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/intro/IntroFragment.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/splash/SplashFragment.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/splash/SplashFragment.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/splash/SplashViewModel.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/leking/lionandfriends/maker/ui/onboarding/splash/SplashViewModel.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro1.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro1.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro2.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro2.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro3.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/drawable/img_intro3.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/bottom_bottom_view.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/bottom_bottom_view.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/fragment_intro.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/fragment_intro.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/fragment_my_pony.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/fragment_my_pony.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/item_intro.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/item_intro.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-de/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-de/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-es/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-es/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-fr/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-fr/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-hi/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-hi/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-in/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-in/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values-pt/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values-pt/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/fragment_add_character.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/fragment_add_character.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -87,7 +276,7 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[DeviceId(pluginId=LocalEmulator, isTemplate=false, identifier=path=/Users/quyle/.android/avd/Pixel_6a.avd)]" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[]" />
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
       <ProjectState />
@@ -111,14 +300,14 @@
     </system>
   </component>
   <component name="GenerateSignedApkSettings">
-    <option name="KEY_STORE_PATH" value="$USER_HOME$/LVT/keyApp/keyStoreST01.jks" />
-    <option name="KEY_ALIAS" value="keyStoreST01" />
+    <option name="KEY_STORE_PATH" value="$PROJECT_DIR$/app/key/keystore.jks" />
+    <option name="KEY_ALIAS" value="alias" />
     <option name="REMEMBER_PASSWORDS" value="true" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="release/v1.0.0" />
+        <entry key="$PROJECT_DIR$" value="release/instagam/v1.0.0" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -136,6 +325,9 @@
     &quot;accountId&quot;: &quot;458ec1b2-fe4e-4e6a-9099-4912ae38510f&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$USER_HOME$/.gradle/caches/8.13/transforms/0d379133d74d80cb7bdf759b32ddabc4/transformed/Adsmod-1.3.4/res/drawable/icon_down.xml" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -144,35 +336,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Android App.app.executor": "Run",
-    "ApkExportedModule": "LionAndFriends.app",
-    "BundleExportedModule": "LionAndFriends.app",
-    "ExportApk.ApkPathForLionAndFriends.app": "/Users/quyle/LeKing/ST001_AnimalMaker/app",
-    "ExportBundle.BundlePathForLionAndFriends.app": "/Users/quyle/LeKing/ST001_AnimalMaker/app",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "release/instagam/v1.0.0",
-    "last_opened_file_path": "/Users/quyle/LeKing/ST001_AnimalMaker/app/src/main/res/drawable",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "show.migrate.to.gradle.popup": "false"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Android App.app.executor&quot;: &quot;Run&quot;,
+    &quot;ApkExportedModule&quot;: &quot;LionAndFriends.app&quot;,
+    &quot;BundleExportedModule&quot;: &quot;LionAndFriends.app&quot;,
+    &quot;ExportApk.ApkPathForLionAndFriends.app&quot;: &quot;/Users/quyle/LeKing/ST001_AnimalMaker/app&quot;,
+    &quot;ExportBundle.BundlePathForLionAndFriends.app&quot;: &quot;/Users/quyle/LeKing/ST001_AnimalMaker/app&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;release/v1.0.6&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/quyle/LeKing/ST001_AnimalMaker/app/src/main/res/drawable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;
   },
-  "keyToStringList": {
-    "ExportApk.BuildVariants": [
-      "release"
+  &quot;keyToStringList&quot;: {
+    &quot;ExportApk.BuildVariants&quot;: [
+      &quot;release&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/app/src/main/res/drawable" />
+      <recent name="$PROJECT_DIR$/app" />
+      <recent name="$PROJECT_DIR$/app/key" />
+    </key>
+    <key name="K2MoveDeclarationsDialog.RECENT_PACKAGE_KEY">
+      <recent name="com.tqascend.lionandfriends.maker" />
+      <recent name="com.tq.accendlab.lionandfriends.maker" />
     </key>
   </component>
   <component name="RunManager">
@@ -248,11 +446,6 @@
         <option name="Android.Gradle.BeforeRunTask" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="Application" factoryName="Application">
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -268,6 +461,8 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/app/src/main/assets/sticker" />
     </ignored-roots>
+    <MESSAGE value="update app" />
+    <option name="LAST_COMMIT_MESSAGE" value="update app" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
@@ -280,6 +475,26 @@
         <entry key="com.leking.lionandfriends.maker.test">
           <value>
             <CheckInfo lastCheckTimestamp="1782195430904" />
+          </value>
+        </entry>
+        <entry key="com.tq.accendlab.lionandfriends.maker">
+          <value>
+            <CheckInfo lastCheckTimestamp="1784350325076" />
+          </value>
+        </entry>
+        <entry key="com.tq.accendlab.lionandfriends.maker.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1784350325058" />
+          </value>
+        </entry>
+        <entry key="com.tqascend.lionandfriends.maker">
+          <value>
+            <CheckInfo lastCheckTimestamp="1788831695239" />
+          </value>
+        </entry>
+        <entry key="com.tqascend.lionandfriends.maker.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1788831695237" />
           </value>
         </entry>
       </map>

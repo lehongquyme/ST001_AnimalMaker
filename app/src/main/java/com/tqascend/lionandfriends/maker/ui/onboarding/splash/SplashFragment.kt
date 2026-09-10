@@ -86,7 +86,7 @@ class SplashFragment : BaseFragment<FragmentSplashBinding, SplashViewModel>(
             !com.tqascend.lionandfriends.maker.utils.WebViewCompatibility.shouldDisableWebViewAds
         ) {
             Admob.getInstance().loadSplashInterAds(
-                requireActivity(), getString(R.string.inter_splash), 30000, 0, interCallBack
+                requireActivity(), getString(R.string.inter_splash), 30000, 2000, interCallBack
             )
         }
 

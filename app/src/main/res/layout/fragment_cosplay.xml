@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:adjustViewBounds="true"
-        android:elevation="-1dp"
+        android:elevation="@dimen/dimension_1_minus"
         android:scaleType="fitXY"
         android:src="@drawable/img_bg_home" />
 
@@ -28,38 +28,38 @@
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/imgRandom"
 
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="20dp"
+        android:layout_width="@dimen/dimension_0"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginHorizontal="@dimen/dimension_20"
+        android:layout_marginTop="@dimen/dimension_20"
         app:cardBackgroundColor="@color/app_color12"
-        app:cardCornerRadius="24dp"
+        app:cardCornerRadius="@dimen/dimension_24"
         app:layout_constraintDimensionRatio="1:1"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/layoutActionBar"
         app:strokeColor="@color/app_color"
-        app:strokeWidth="2dp">
+        app:strokeWidth="@dimen/dimension_2">
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:padding="16dp"
+            android:padding="@dimen/dimension_16"
             >
 
 
                 <androidx.cardview.widget.CardView
                     android:id="@+id/material2"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     app:cardBackgroundColor="@color/app_color6"
 
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="0dp"
+                    app:cardCornerRadius="@dimen/dimension_20"
+                    app:cardElevation="@dimen/dimension_0"
                     >
 
                     <!--            imvImage-->
@@ -97,18 +97,18 @@
 
     <FrameLayout
         android:id="@+id/random"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginStart="20dp"
-        android:layout_marginEnd="8dp"
-        android:layout_marginTop="10dp"
+        android:layout_width="@dimen/dimension_0"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginStart="@dimen/dimension_20"
+        android:layout_marginEnd="@dimen/dimension_8"
+        android:layout_marginTop="@dimen/dimension_10"
         android:background="@drawable/bg_cosplay"
         app:layout_constraintDimensionRatio="4:1"
         app:layout_constraintEnd_toStartOf="@+id/show"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/imgRandom"
         app:strokeColor="@color/app_color2"
-        app:strokeWidth="1dp">
+        app:strokeWidth="@dimen/dimension_1">
 
         <TextView
             android:id="@+id/txtRandom"
@@ -117,26 +117,26 @@
             android:layout_height="match_parent"
             android:fontFamily="@font/baloo2_bold"
             android:gravity="center"
-            android:layout_marginBottom="4dp"
+            android:layout_marginBottom="@dimen/dimension_4"
             android:text="@string/random"
             android:textColor="@color/app_color"
-            android:textSize="20sp"
-            app:strokeWidth="1dp" />
+            android:textSize="@dimen/text_size_20"
+            app:strokeWidth="@dimen/dimension_1" />
     </FrameLayout>
 
     <FrameLayout
         android:id="@+id/show"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginEnd="20dp"
-        android:layout_marginStart="8dp"
+        android:layout_width="@dimen/dimension_0"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginEnd="@dimen/dimension_20"
+        android:layout_marginStart="@dimen/dimension_8"
         android:background="@drawable/bg_cosplay1"
         app:layout_constraintDimensionRatio="4:1"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/random"
         app:layout_constraintTop_toTopOf="@+id/random"
         app:strokeColor="@color/app_color2"
-        app:strokeWidth="1dp">
+        app:strokeWidth="@dimen/dimension_1">
 
         <TextView
             android:id="@+id/txtShow"
@@ -146,10 +146,10 @@
             android:fontFamily="@font/baloo2_bold"
             android:gravity="center"
             android:text="@string/cosplay"
-            android:layout_marginBottom="4dp"
+            android:layout_marginBottom="@dimen/dimension_4"
             android:textColor="@color/app_color"
-            android:textSize="20sp"
-            app:strokeWidth="1dp" />
+            android:textSize="@dimen/text_size_20"
+            app:strokeWidth="@dimen/dimension_1" />
     </FrameLayout>
     <FrameLayout
         android:id="@+id/showGuide"
@@ -161,7 +161,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:paddingHorizontal="20dp"
+            android:paddingHorizontal="@dimen/dimension_20"
             >
 
 
@@ -178,26 +178,26 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:layout_marginHorizontal="36dp"
-                    android:layout_marginVertical="40dp"
+                    android:layout_marginHorizontal="@dimen/dimension_36"
+                    android:layout_marginVertical="@dimen/dimension_32_"
                     android:fontFamily="@font/baloo2_bold"
                     android:gravity="center"
                     android:text="@string/context_guide_body"
                     android:textColor="@color/app_color"
-                    android:textSize="15sp" />
+                    android:textSize="@dimen/text_size_15" />
             </FrameLayout>
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/buttomTilte"
 
-                app:strokeWidth="0dp"
-                app:cardElevation="0dp"
-                android:layout_marginBottom="-30dp"
+                app:strokeWidth="@dimen/dimension_0"
+                app:cardElevation="@dimen/dimension_0"
+                android:layout_marginBottom="@dimen/dimension_minus_30"
                 app:layout_constraintDimensionRatio="3.2:0.73"
                 app:cardPreventCornerOverlap="false"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:paddingHorizontal="-2dp"
-                android:elevation="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
+                android:paddingHorizontal="@dimen/dimension_2_"
+                android:elevation="@dimen/dimension_0"
                 app:layout_constraintBottom_toTopOf="@+id/frameLayout"
                 app:layout_constraintEnd_toEndOf="@+id/frameLayout"
                 app:layout_constraintStart_toStartOf="@+id/frameLayout"
@@ -212,20 +212,20 @@
             </com.google.android.material.card.MaterialCardView>
             <androidx.appcompat.widget.AppCompatImageView
                 android:id="@+id/closeGuide"
-                android:layout_width="36dp"
-                android:layout_height="36dp"
+                android:layout_width="@dimen/dimension_36"
+                android:layout_height="@dimen/dimension_36"
                 android:src="@drawable/ic_close_guide"
                 app:layout_constraintTop_toBottomOf="@+id/frameLayout"
                 app:layout_constraintStart_toStartOf="@+id/frameLayout"
                 app:layout_constraintEnd_toEndOf="@+id/frameLayout"
-                android:layout_marginTop="12dp" />
+                android:layout_marginTop="@dimen/dimension_12" />
         </androidx.constraintlayout.widget.ConstraintLayout>
     </FrameLayout>
     <FrameLayout
         android:id="@+id/flNativeCollab"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="100dp"
+        android:elevation="@dimen/dimension_100"
         app:layout_constraintBottom_toBottomOf="parent">
 
     </FrameLayout>

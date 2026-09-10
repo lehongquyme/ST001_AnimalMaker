@@ -13,21 +13,21 @@
     <!-- Nút đóng quảng cáo -->
     <ImageView
         android:id="@+id/close_button"
-        android:layout_width="28dp"
-        android:layout_height="28dp"
+        android:layout_width="@dimen/dimension_28"
+        android:layout_height="@dimen/dimension_28"
         android:layout_gravity="top|end"
-        android:layout_marginTop="46dp"
-        android:layout_marginEnd="16dp"
+        android:layout_marginTop="@dimen/dimension_46"
+        android:layout_marginEnd="@dimen/dimension_16"
         android:src="@drawable/ic_close_dialog_native" />
     <ImageView
         android:id="@+id/close_button2"
-        android:layout_width="28dp"
-        android:layout_height="28dp"
+        android:layout_width="@dimen/dimension_28"
+        android:layout_height="@dimen/dimension_28"
         android:layout_gravity="top|start"
-        android:layout_marginTop="56dp"
+        android:layout_marginTop="@dimen/dimension_56"
         android:clickable="true"
         android:focusable="true"
-        android:elevation="900dp"
-        android:layout_marginStart="6dp"
+        android:elevation="@dimen/dimension_900"
+        android:layout_marginStart="@dimen/dimension_6"
         android:src="@drawable/ic_close_dialog_native1" />
 </FrameLayout>

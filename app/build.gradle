@@ -18,7 +18,7 @@ if (signingPropertiesFile.exists()) {
 def hasReleaseSigning = ["storeFile", "storePassword", "alias", "keyPassword"].every {
     signingProperties.getProperty(it)?.trim()
 }
-def releaseVersionCode = (signingProperties.getProperty("versionCode") ?: "7").toInteger()
+def releaseVersionCode = (signingProperties.getProperty("versionCode") ?: "10").toInteger()
 def releaseVersionName = signingProperties.getProperty("versionName") ?: "1.0.6"
 
 android {

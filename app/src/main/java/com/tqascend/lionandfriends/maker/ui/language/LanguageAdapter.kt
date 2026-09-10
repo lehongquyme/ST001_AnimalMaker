@@ -1,14 +1,8 @@
 package com.tqascend.lionandfriends.maker.ui.language
 
-import android.annotation.SuppressLint
 import android.content.Context
 import com.tqascend.lionandfriends.maker.R
 import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
-import com.tqascend.lionandfriends.maker.core.extention.gone
-import com.tqascend.lionandfriends.maker.core.extention.invisible
-import com.tqascend.lionandfriends.maker.core.extention.loadImage
-import com.tqascend.lionandfriends.maker.core.extention.onClick
-import com.tqascend.lionandfriends.maker.core.extention.visible
 import com.tqascend.lionandfriends.maker.data.model.language.LanguageModel
 import com.tqascend.lionandfriends.maker.databinding.ItemLanguageBinding
 
@@ -30,21 +24,45 @@ class LanguageAdapter (val context: Context) : BaseAdapter<LanguageModel, ItemLa
             }
             btnRadio.setImageResource(ratio)
 
-//           if (item.activate) flFocus.visible() else flFocus.invisible()
-
-
-            root.onClick {
-                onItemClick.invoke(item.code)
+            root.setOnClickListener {
+                // Do not use the app-wide debounced click listener here: users can
+                // intentionally switch between languages in quick succession.
+                if (selectItem(position)) {
+                    onItemClick.invoke(item.code)
+                }
             }
         }
     }
-    @SuppressLint("NotifyDataSetChanged")
-    fun submitItem(position: Int) {
+
+    /** Updates only the previously selected row and the newly selected row. */
+    fun selectItem(position: Int): Boolean {
+        if (position !in items.indices || items[position].activate) return false
+
         val oldSelected = items.indexOfFirst { it.activate }
         items.forEach { it.activate = false }
         items[position].activate = true
-        // Chỉ update 2 item thay đổi, không redraw toàn bộ list
+
         if (oldSelected >= 0) notifyItemChanged(oldSelected)
         notifyItemChanged(position)
+        return true
+    }
+
+    /**
+     * Keeps an already rendered list intact when only its selected item changes.
+     * This avoids a full RecyclerView refresh after each tap.
+     */
+    fun submitLanguages(list: List<LanguageModel>) {
+        val hasSameItems = items.size == list.size &&
+            items.indices.all { index -> items[index].code == list[index].code }
+
+        if (!hasSameItems) {
+            submitList(list)
+            return
+        }
+
+        val selectedPosition = list.indexOfFirst { it.activate }
+        if (selectedPosition >= 0) {
+            selectItem(selectedPosition)
+        }
     }
 }

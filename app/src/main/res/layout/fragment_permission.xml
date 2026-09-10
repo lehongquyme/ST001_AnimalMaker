@@ -9,7 +9,7 @@
         android:id="@+id/layoutActionBar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="1dp"
+        android:elevation="@dimen/dimension_1"
         app:layout_constraintTop_toTopOf="parent">
 
         <include
@@ -22,31 +22,30 @@
         android:layout_height="match_parent"
         android:src="@drawable/img_bg_lang"
         android:scaleType="fitXY"
-        android:elevation="-1dp"
+        android:elevation="@dimen/dimension_1_minus"
         android:adjustViewBounds="true"/>
 
     <ImageView
         android:id="@+id/imgPermission"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="55dp"
+        android:layout_width="@dimen/dimension_0"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginHorizontal="@dimen/dimension_55"
         app:layout_constraintDimensionRatio="1:1"
         android:adjustViewBounds="true"
         android:src="@drawable/img_permission"
-        android:layout_marginBottom="20dp"
-        app:layout_constraintBottom_toTopOf="@+id/txtPermission"
+        app:layout_constraintBottom_toTopOf="@+id/tvContinue"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/layoutActionBar" />
 
     <TextView
         android:id="@+id/txtPermission"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="20dp"
+        android:layout_marginHorizontal="@dimen/dimension_20"
         android:gravity="center"
         android:fontFamily="@font/baloo2_bold"
-        android:textSize="16sp"
+        android:textSize="@dimen/text_size_16"
         android:textColor="@color/app_color"
         app:layout_constraintBottom_toTopOf="@+id/scrollView2"
         app:layout_constraintEnd_toEndOf="parent"
@@ -57,45 +56,45 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:scrollbars="none"
-        android:layout_marginBottom="7dp"
+        android:layout_marginBottom="@dimen/dimension_7"
         app:layout_constraintBottom_toTopOf="@+id/native_ads">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="20dp"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             android:orientation="vertical">
 
             <!-- btnStorage-->
             <RelativeLayout
                 android:id="@+id/btnStorage"
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_margin="1dp"
+                android:layout_height="@dimen/dimension_56"
+                android:layout_margin="@dimen/dimension_1"
                 android:background="@drawable/bg_frame_permission">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"
-                    android:paddingHorizontal="5dp"
+                    android:paddingHorizontal="@dimen/dimension_5"
                     android:layout_centerVertical="true"
-                    android:layout_marginStart="16dp"
+                    android:layout_marginStart="@dimen/dimension_16"
                     android:gravity="center_vertical"
                     style="@style/single_marquee"
                     android:text="@string/storage"
                     android:textColor="@color/app_color"
                     android:fontFamily="@font/italianno_regular"
-                    android:textSize="30sp" />
+                    android:textSize="@dimen/text_size_30" />
 
                 <ImageView
                     android:id="@+id/swPermission"
-                    android:layout_width="56dp"
-                    android:layout_height="32dp"
+                    android:layout_width="@dimen/dimension_56"
+                    android:layout_height="@dimen/dimension_28_draw"
                     android:layout_alignParentEnd="true"
                     android:layout_centerVertical="true"
-                    android:layout_marginTop="8.5dp"
-                    android:layout_marginBottom="11.5dp"
-                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="@dimen/dimension_8_5"
+                    android:layout_marginBottom="@dimen/dimension_11_5"
+                    android:layout_marginEnd="@dimen/dimension_16"
                     android:src="@drawable/switch_off" />
             </RelativeLayout>
 
@@ -103,8 +102,8 @@
             <RelativeLayout
                 android:id="@+id/btnNotification"
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="16dp"
+                android:layout_height="@dimen/dimension_56"
+                android:layout_marginTop="@dimen/dimension_16"
                 android:background="@drawable/bg_frame_permission">
 
                 <TextView
@@ -112,23 +111,23 @@
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"
                     android:layout_centerVertical="true"
-                    android:layout_marginStart="16dp"
+                    android:layout_marginStart="@dimen/dimension_16"
                     android:fontFamily="@font/italianno_regular"
                     android:gravity="center_vertical"
                     android:text="@string/notification"
-                    android:paddingHorizontal="5dp"
+                    android:paddingHorizontal="@dimen/dimension_5"
                     android:textColor="@color/app_color"
-                    android:textSize="30sp" />
+                    android:textSize="@dimen/text_size_30" />
 
                 <ImageView
                     android:id="@+id/swNotification"
-                    android:layout_width="56dp"
-                    android:layout_height="32dp"
+                    android:layout_width="@dimen/dimension_56"
+                    android:layout_height="@dimen/dimension_28_draw"
                     android:layout_alignParentEnd="true"
                     android:layout_centerVertical="true"
-                    android:layout_marginTop="8.5dp"
-                    android:layout_marginEnd="16dp"
-                    android:layout_marginBottom="11.5dp"
+                    android:layout_marginTop="@dimen/dimension_8_5"
+                    android:layout_marginEnd="@dimen/dimension_16"
+                    android:layout_marginBottom="@dimen/dimension_11_5"
                     android:src="@drawable/switch_off" />
             </RelativeLayout>
 
@@ -145,19 +144,19 @@
     </FrameLayout>
     <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvContinue"
-        android:visibility="gone"
+
+        android:visibility="invisible"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="12dp"
+        android:layout_marginHorizontal="@dimen/dimension_16"
         android:gravity="center"
-        android:fontFamily="@font/italianno_regular"
+        android:fontFamily="@font/js_math_cmmi"
         android:text="@string/continue_per"
-        android:layout_marginBottom="10dp"
         app:outerStrokeColor="@color/app_color2"
-        app:outerStrokeWidth="1dp"
+        app:outerStrokeWidth="@dimen/dimension_1"
         android:textColor="@color/app_color"
-        android:textSize="26sp"
-        app:layout_constraintBottom_toBottomOf="@+id/layoutActionBar"
+        android:textSize="@dimen/text_size_22"
+        app:layout_constraintBottom_toTopOf="@+id/txtPermission"
         app:layout_constraintEnd_toEndOf="@+id/layoutActionBar"
         />
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -22,6 +22,7 @@ import com.tqascend.lionandfriends.maker.core.base.BaseFragment
 import com.tqascend.lionandfriends.maker.core.extention.checkPermissions
 import com.tqascend.lionandfriends.maker.core.extention.goToSettings
 import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.invisible
 import com.tqascend.lionandfriends.maker.core.extention.onClick
 import com.tqascend.lionandfriends.maker.core.extention.requestPermission
 import com.tqascend.lionandfriends.maker.core.extention.select
@@ -46,7 +47,7 @@ class PermissionFragment : BaseFragment<FragmentPermissionBinding, PermissionVie
 
 
     override fun viewListener() {
-            binding.tvContinue.gone()
+            binding.tvContinue.invisible()
             binding.swPermission.onClick(1500) { handlePermissionRequest(isStorage = true) }
             binding.swNotification.onClick(1500) { handlePermissionRequest(isStorage = false) }
             binding.tvContinue.onClick(1000) {

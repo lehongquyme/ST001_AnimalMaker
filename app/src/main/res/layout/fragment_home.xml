@@ -29,9 +29,9 @@
     <androidx.cardview.widget.CardView
         android:id="@+id/title_home"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        app:cardCornerRadius="20dp"
-        android:layout_marginHorizontal="37dp"
+        android:layout_height="@dimen/dimension_0"
+        app:cardCornerRadius="@dimen/dimension_20"
+        android:layout_marginHorizontal="@dimen/dimension_37"
         android:foreground="@drawable/img_title_home"
         app:layout_constraintDimensionRatio="3:1.78"
         app:layout_constraintTop_toBottomOf="@+id/layoutActionBar"/>
@@ -40,10 +40,10 @@
     <ScrollView
         android:id="@+id/scvMain"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="20dp"
-        android:layout_marginBottom="0dp"
-        android:elevation="1dp"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginTop="@dimen/dimension_20"
+        android:layout_marginBottom="@dimen/dimension_0"
+        android:elevation="@dimen/dimension_1"
         android:scrollbars="none"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toBottomOf="@id/title_home">
@@ -51,15 +51,15 @@
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingBottom="30dp"
-            android:layout_marginHorizontal="10dp">
+            android:paddingBottom="@dimen/dimension_30"
+            android:layout_marginHorizontal="@dimen/dimension_10">
 
             <androidx.constraintlayout.widget.ConstraintLayout
-                android:layout_marginTop="16dp"
-                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="@dimen/dimension_16"
+                android:layout_marginHorizontal="@dimen/dimension_10"
                 android:id="@+id/btnCreate"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toStartOf="@+id/btnCosPlay"
@@ -78,30 +78,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv1"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/pony_maker"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar1"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv1"
@@ -110,9 +110,9 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/btnCosPlay"
-                android:layout_marginHorizontal="10dp"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_marginHorizontal="@dimen/dimension_10"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toTopOf="@+id/btnCreate"
                 app:layout_constraintDimensionRatio="1:1.2"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -130,30 +130,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv2"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/cosplay"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar2"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv2"
@@ -161,11 +161,11 @@
                     app:layout_constraintTop_toTopOf="parent" />
             </androidx.constraintlayout.widget.ConstraintLayout>
    <androidx.constraintlayout.widget.ConstraintLayout
-                android:layout_marginTop="16dp"
-                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="@dimen/dimension_16"
+                android:layout_marginHorizontal="@dimen/dimension_10"
                 android:id="@+id/btnRandom"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toBottomOf="@+id/btnCreate"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toStartOf="@+id/btnQuick"
@@ -184,30 +184,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv3"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/random"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar1"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv3"
@@ -216,9 +216,9 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/btnQuick"
-                android:layout_marginHorizontal="10dp"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_marginHorizontal="@dimen/dimension_10"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toTopOf="@+id/btnRandom"
                 app:layout_constraintDimensionRatio="1:1.2"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -236,30 +236,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv4"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/quick"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar2"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv4"
@@ -267,11 +267,11 @@
                     app:layout_constraintTop_toTopOf="parent" />
             </androidx.constraintlayout.widget.ConstraintLayout>
  <androidx.constraintlayout.widget.ConstraintLayout
-                android:layout_marginTop="16dp"
-                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="@dimen/dimension_16"
+                android:layout_marginHorizontal="@dimen/dimension_10"
                 android:id="@+id/btnWeb"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toBottomOf="@+id/btnRandom"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toStartOf="@+id/btnMyAlbum"
@@ -290,30 +290,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv5"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/fluffy_cat_chill"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar1"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv5"
@@ -322,9 +322,9 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/btnMyAlbum"
-                android:layout_marginHorizontal="10dp"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_marginHorizontal="@dimen/dimension_10"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 app:layout_constraintTop_toTopOf="@+id/btnWeb"
                 app:layout_constraintDimensionRatio="1:1.2"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -342,30 +342,30 @@
                 <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                     android:id="@+id/tv6"
                     style="@style/single_marquee"
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:background="@drawable/img_bg_tv1"
                     android:fontFamily="@font/baloo2_extrabold"
                     android:gravity="center"
-                    android:paddingHorizontal="2dp"
+                    android:paddingHorizontal="@dimen/dimension_2"
                     android:shadowColor="@color/app_color"
                     android:shadowDx="5"
                     android:shadowDy="-5"
                     android:shadowRadius="5"
                     android:text="@string/my_creation"
                     android:textColor="@color/app_color2"
-                    android:textSize="22sp"
+                    android:textSize="@dimen/text_size_22"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintDimensionRatio="2.1:0.86"
 
                     app:outerStrokeColor="@color/app_color"
-                    app:outerStrokeWidth="1dp" />
+                    app:outerStrokeWidth="@dimen/dimension_1" />
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
+                    android:layout_width="@dimen/dimension_0"
+                    android:layout_height="@dimen/dimension_0"
                     android:src="@drawable/img_avatar2"
                     app:layout_constraintDimensionRatio="0.96:1.1"
                     app:layout_constraintEnd_toStartOf="@+id/tv6"
@@ -381,7 +381,7 @@
         android:id="@+id/flNativeCollab"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="100dp"
+        android:elevation="@dimen/dimension_100"
         app:layout_constraintBottom_toBottomOf="parent">
 
     </FrameLayout>
@@ -390,10 +390,10 @@
         android:id="@+id/offlineAssistant"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="12dp"
-        android:layout_marginEnd="12dp"
-        android:layout_marginBottom="18dp"
-        android:elevation="200dp"
+        android:layout_marginStart="@dimen/dimension_12"
+        android:layout_marginEnd="@dimen/dimension_12"
+        android:layout_marginBottom="@dimen/dimension_18"
+        android:elevation="@dimen/dimension_200"
         android:gravity="bottom"
         android:orientation="horizontal"
         android:visibility="gone"
@@ -404,34 +404,34 @@
 
         <ImageView
             android:id="@+id/assistantMascot"
-            android:layout_width="128dp"
-            android:layout_height="180dp"
+            android:layout_width="@dimen/dimension_128"
+            android:layout_height="@dimen/dimension_180"
             android:adjustViewBounds="true"
             android:contentDescription="@string/assistant_mascot_description"
             android:scaleType="fitCenter"
             android:src="@drawable/assistant_bear" />
 
         <LinearLayout
-            android:layout_width="0dp"
+            android:layout_width="@dimen/dimension_0"
             android:layout_height="wrap_content"
-            android:layout_marginStart="-8dp"
-            android:layout_marginBottom="24dp"
+            android:layout_marginStart="@dimen/dimension_minus_8"
+            android:layout_marginBottom="@dimen/dimension_24"
             android:layout_weight="1"
             android:background="@drawable/bg_offline_assistant_bubble"
             android:orientation="vertical"
-            android:paddingStart="18dp"
-            android:paddingTop="12dp"
-            android:paddingEnd="12dp"
-            android:paddingBottom="12dp">
+            android:paddingStart="@dimen/dimension_18"
+            android:paddingTop="@dimen/dimension_12"
+            android:paddingEnd="@dimen/dimension_12"
+            android:paddingBottom="@dimen/dimension_12">
 
             <ImageButton
                 android:id="@+id/btnCloseAssistant"
-                android:layout_width="32dp"
-                android:layout_height="32dp"
+                android:layout_width="@dimen/dimension_28_draw"
+                android:layout_height="@dimen/dimension_28_draw"
                 android:layout_gravity="end"
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/assistant_close"
-                android:padding="8dp"
+                android:padding="@dimen/dimension_8"
                 android:src="@drawable/ic_close_1"
                 app:tint="@color/app_color" />
 
@@ -442,22 +442,22 @@
                 android:fontFamily="@font/baloo2_bold"
                 android:gravity="center"
                 android:textColor="@color/app_color"
-                android:textSize="16sp"
+                android:textSize="@dimen/text_size_16"
                 tools:text="Chào mừng đến với LionAndFriends: Animal Maker!" />
 
             <Button
                 android:id="@+id/btnAssistantGuide"
                 android:layout_width="wrap_content"
-                android:layout_height="40dp"
+                android:layout_height="@dimen/dimension_32_"
                 android:layout_gravity="center_horizontal"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="@dimen/dimension_10"
                 android:background="@drawable/bg_offline_assistant_button"
                 android:fontFamily="@font/baloo2_bold"
-                android:minWidth="120dp"
+                android:minWidth="@dimen/dimension_120"
                 android:text="@string/assistant_guide_button"
                 android:textAllCaps="false"
                 android:textColor="@color/white"
-                android:textSize="14sp" />
+                android:textSize="@dimen/text_size_14" />
         </LinearLayout>
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -83,6 +83,8 @@ class QuickViewModel @Inject constructor(
     companion object {
         const val TOTAL_ITEMS = 20
         const val PAGE_SIZE = 6
+        // Original preview resolution. At 380px each layer/canvas requires
+        // more than twice the pixel work of this size, which delays the grid.
         const val MERGE_SIZE = 256
     }
 
@@ -139,18 +141,25 @@ class QuickViewModel @Inject constructor(
 
             if (available.isEmpty()) { _isLoading.value = false; return@launch }
 
+            // Generate local previews for the first screen. Previously the list
+            // was shuffled after creation, so the initial six cards could all be
+            // remote templates and wait for every PNG layer to download.
+            // Selections remain random; only the first-screen source is chosen
+            // for immediate availability.
+            val localTemplates = available.filterNot { it.id.startsWith("online_") }
+            val firstScreenTemplates = localTemplates.ifEmpty { available }
+
             // ── Sinh đủ 20 items bằng cách random nhiều lần từ các template ──
             val all = mutableListOf<QuickMixItem>()
-            var count = 0
-            while (all.size < TOTAL_ITEMS) {
-                val template = available[count % available.size]
+            repeat(TOTAL_ITEMS) { position ->
+                val source = if (position < PAGE_SIZE) firstScreenTemplates else available
+                val sourcePosition = if (position < PAGE_SIZE) position else position - PAGE_SIZE
+                val template = source[sourcePosition % source.size]
                 val idx      = templates.indexOf(template)
                 val sel      = randomSelections(template)
                 val resolved = resolvePaths(template, sel)
-                all.add(QuickMixItem(idx, template, sel, resolved, position = count))  // ← gán position
-                count++
+                all.add(QuickMixItem(idx, template, sel, resolved, position = position))
             }
-            all.shuffle()
             all.forEachIndexed { i, item -> keyToPosition[itemKey(item)] = i }
             _items.value = all
             _isLoading.value = false

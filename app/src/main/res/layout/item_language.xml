@@ -4,21 +4,21 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="8dp">
+    android:layout_marginBottom="@dimen/dimension_8">
 
     <!-- Container chính — flat ConstraintLayout, không lồng -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/flMain"
         android:layout_width="match_parent"
-        android:layout_height="56dp"
+        android:layout_height="@dimen/dimension_56"
         android:background="@drawable/frame_select_language"
-        android:elevation="2dp">
+        android:elevation="@dimen/dimension_2">
 
         <ImageView
             android:id="@+id/imvFlag"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_marginStart="8dp"
+            android:layout_width="@dimen/dimension_36"
+            android:layout_height="@dimen/dimension_36"
+            android:layout_marginStart="@dimen/dimension_8"
             android:src="@drawable/ic_flag_english"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -26,9 +26,9 @@
 
         <ImageView
             android:id="@+id/btnRadio"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="8dp"
+            android:layout_width="@dimen/dimension_36"
+            android:layout_height="@dimen/dimension_36"
+            android:layout_margin="@dimen/dimension_8"
             android:src="@drawable/ic_un_select_lang"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -39,20 +39,20 @@
         <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
             android:id="@+id/tvLang"
             style="@style/single_marquee"
-            android:layout_width="0dp"
+            android:layout_width="@dimen/dimension_0"
             android:layout_height="wrap_content"
-            android:layout_marginStart="6dp"
+            android:layout_marginStart="@dimen/dimension_6"
             android:fontFamily="@font/baloo2_extrabold"
             android:gravity="start"
             android:text="language"
             android:textColor="@color/white"
-            android:textSize="20sp"
+            android:textSize="@dimen/text_size_20"
             app:layout_constraintBottom_toBottomOf="@+id/imvFlag"
             app:layout_constraintEnd_toStartOf="@+id/btnRadio"
             app:layout_constraintStart_toEndOf="@+id/imvFlag"
             app:layout_constraintTop_toTopOf="@+id/imvFlag"
             app:outerStrokeColor="#747E20"
-            app:outerStrokeWidth="2dp" />
+            app:outerStrokeWidth="@dimen/dimension_2" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

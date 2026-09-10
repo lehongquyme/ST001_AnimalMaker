@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="text_size_8">10.4sp</dimen>
+    <dimen name="text_size_9">11.7sp</dimen>
+    <dimen name="text_size_10">13sp</dimen>
+    <dimen name="text_size_12">15.6sp</dimen>
+    <dimen name="text_size_14">18.2sp</dimen>
+    <dimen name="text_size_16">20.8sp</dimen>
+    <dimen name="text_size_18">23.4sp</dimen>
+    <dimen name="text_size_20">26sp</dimen>
+    <dimen name="text_size_24">31.2sp</dimen>
+    <dimen name="text_size_26">33.8sp</dimen>
+    <dimen name="text_size_28">36.4sp</dimen>
+    <dimen name="text_size_40">52sp</dimen>
+    <dimen name="text_size_50">65sp</dimen>
+    <dimen name="text_size_11">14.3sp</dimen>
+    <dimen name="text_size_15">19.5sp</dimen>
+    <dimen name="text_size_17">22.1sp</dimen>
+    <dimen name="text_size_22">28.6sp</dimen>
+    <dimen name="text_size_13">16.9sp</dimen>
+
+    <dimen name="text_size_30">39sp</dimen>
+</resources>

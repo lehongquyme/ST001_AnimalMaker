@@ -14,11 +14,11 @@
 
     <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/appCompatImageView4"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:visibility="gone"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="60dp"
+        android:layout_marginHorizontal="@dimen/dimension_20"
+        android:layout_marginTop="@dimen/dimension_60"
         android:adjustViewBounds="true"
         android:src="@drawable/img_title_home"
         app:layout_constraintEnd_toEndOf="parent"
@@ -27,9 +27,9 @@
 
     <FrameLayout
         android:id="@+id/progressWrapper"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="20dp"
+        android:layout_width="@dimen/dimension_0"
+        android:layout_height="@dimen/dimension_0"
+        android:layout_marginHorizontal="@dimen/dimension_20"
         android:background="@drawable/bg_progress_track_splash"
         android:clipChildren="true"
         app:layout_constraintBottom_toTopOf="@+id/appCompatTextView2"
@@ -42,14 +42,14 @@
             android:id="@+id/progressFill"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_margin="3dp"
+            android:layout_margin="@dimen/dimension_3"
             android:background="@drawable/bg_progress_fill" />
 
         <!-- Container clip cho overlay + cap -->
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_margin="3dp"
+            android:layout_margin="@dimen/dimension_3"
             android:clipChildren="true"
             android:clipToPadding="true">
 
@@ -58,15 +58,15 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 app:cardBackgroundColor="@color/transparent"
-                app:cardCornerRadius="20dp"
-                app:strokeWidth="0dp">
+                app:cardCornerRadius="@dimen/dimension_20"
+                app:strokeWidth="@dimen/dimension_0">
 
                 <View
                     android:id="@+id/progressOverlay"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_gravity="start"
-                    android:layout_marginStart="18dp"
+                    android:layout_marginStart="@dimen/dimension_18"
                     android:background="@drawable/bg_progress_dark_overlay" />
 
             </com.google.android.material.card.MaterialCardView>
@@ -74,10 +74,10 @@
             <!-- capRight di chuyển ở START -->
             <ImageView
                 android:id="@+id/progressCap"
-                android:layout_width="12dp"
+                android:layout_width="@dimen/dimension_12"
                 android:layout_height="match_parent"
                 android:layout_gravity="start|center_vertical"
-                android:layout_marginStart="6dp"
+                android:layout_marginStart="@dimen/dimension_6"
                 android:scaleType="fitXY"
                 android:src="@drawable/ic_progress_cap_right" />
         </FrameLayout>
@@ -85,11 +85,11 @@
         <!-- capLeft cố định ở END -->
         <ImageView
             android:id="@+id/progressCapLeft"
-            android:layout_width="11dp"
+            android:layout_width="@dimen/dimension_11"
             android:layout_height="match_parent"
             android:layout_gravity="end|center_vertical"
-            android:layout_marginVertical="3dp"
-            android:layout_marginEnd="3dp"
+            android:layout_marginVertical="@dimen/dimension_3"
+            android:layout_marginEnd="@dimen/dimension_3"
             android:scaleType="fitXY" />
 
     </FrameLayout>
@@ -97,13 +97,13 @@
         android:id="@+id/appCompatTextView2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="10dp"
+        android:layout_marginBottom="@dimen/dimension_10"
         android:fontFamily="@font/baloo2_bold"
         android:gravity="center"
         android:text="@string/this_action_may_contain_advertising"
         android:textColor="@color/white"
-        android:textSize="15sp"
+        android:textSize="@dimen/text_size_15"
         app:outerStrokeColor="@color/app_color"
-        app:outerStrokeWidth="1dp"
+        app:outerStrokeWidth="@dimen/dimension_1"
         app:layout_constraintBottom_toBottomOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -26,10 +26,10 @@
                     android:src="@color/lightTransparent" />
 
                 <LinearLayout
-                    android:layout_width="0dp"
+                    android:layout_width="@dimen/dimension_0"
                     android:layout_height="wrap_content"
-                    android:layout_marginLeft="8dp"
-                    android:layout_marginRight="8dp"
+                    android:layout_marginLeft="@dimen/dimension_8"
+                    android:layout_marginRight="@dimen/dimension_8"
                     android:layout_weight="1"
                     android:orientation="vertical">
 
@@ -40,11 +40,11 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:background="@color/lightTransparent"
-                        android:textSize="12dp" />
+                        android:textSize="@dimen/dimension_12" />
 
                     <LinearLayout
                         android:background="@color/lightTransparent"
-                        android:layout_marginTop="4dp"
+                        android:layout_marginTop="@dimen/dimension_4"
                         android:layout_width="fill_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal">
@@ -52,26 +52,26 @@
                             style="@style/AppTheme.Ads2" />
                         <TextView
                             android:lines="2"
-                            android:layout_marginLeft="5dp"
+                            android:layout_marginLeft="@dimen/dimension_5"
                             android:id="@+id/ad_body"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:maxLines="1"
                             android:background="@color/lightTransparent"
-                            android:textSize="10dp" />
+                            android:textSize="@dimen/dimension_10" />
 
                     </LinearLayout>
                 </LinearLayout>
 
                  <androidx.appcompat.widget.AppCompatButton
                     android:id="@+id/ad_call_to_action"
-                    android:layout_width="110dp"
-                    android:layout_height="35dp"
+                    android:layout_width="@dimen/dimension_110"
+                    android:layout_height="@dimen/dimension_35"
                     android:layout_gravity="center_vertical"
                     android:background="@color/lightTransparent"
                     android:gravity="center"
                     android:textColor="@color/colorWhite"
-                    android:textSize="8dp"
+                    android:textSize="@dimen/dimension_8"
                     android:textStyle="bold" />
 
             </LinearLayout>

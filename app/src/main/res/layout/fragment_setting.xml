@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:adjustViewBounds="true"
-        android:elevation="-1dp"
+        android:elevation="@dimen/dimension_1_minus"
         android:scaleType="fitXY"
         android:src="@drawable/img_bg_home" />
 
@@ -26,9 +26,9 @@
     </FrameLayout>
 
     <FrameLayout
-        android:elevation="2dp"
+        android:elevation="@dimen/dimension_2"
         android:id="@+id/layoutTitleBar"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="wrap_content"
         app:layout_constraintStart_toStartOf="@+id/recycleSetting"
         app:layout_constraintEnd_toEndOf="@+id/recycleSetting"
@@ -42,12 +42,12 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_marginTop="-30dp"
-        android:paddingVertical="50dp"
-        android:elevation="1dp"
+        android:layout_marginTop="@dimen/dimension_minus_30"
+        android:paddingVertical="@dimen/dimension_50"
+        android:elevation="@dimen/dimension_1"
         android:id="@+id/recycleSetting"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="24dp"
+        android:layout_marginHorizontal="@dimen/dimension_24"
         android:background="@drawable/bg_recycle_lang"
         android:orientation="vertical"
         app:layout_constraintTop_toBottomOf="@id/layoutTitleBar">
@@ -56,8 +56,8 @@
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/btnLang"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginHorizontal="20dp"
+            android:layout_height="@dimen/dimension_56"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             android:background="@drawable/bg_cosplay1"
             android:gravity="center_vertical"
             android:orientation="horizontal"
@@ -68,12 +68,12 @@
 
             <ImageView
                 android:id="@+id/ic_lang"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 android:layout_gravity="center_vertical"
-                android:layout_marginStart="20dp"
-                android:layout_marginTop="9.5dp"
-                android:layout_marginBottom="14.5dp"
+                android:layout_marginStart="@dimen/dimension_20"
+                android:layout_marginTop="@dimen/dimension_9_5"
+                android:layout_marginBottom="@dimen/dimension_14_5"
                 android:src="@drawable/ic_lang_set"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintDimensionRatio="1:1"
@@ -83,29 +83,29 @@
             <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                 android:id="@+id/txt1"
                 style="@style/single_marquee"
-                android:layout_width="0dp"
+                android:layout_width="@dimen/dimension_0"
                 android:layout_height="match_parent"
-                android:layout_marginTop="7dp"
-                android:layout_marginEnd="12dp"
-                android:layout_marginBottom="12dp"
+                android:layout_marginTop="@dimen/dimension_7"
+                android:layout_marginEnd="@dimen/dimension_12"
+                android:layout_marginBottom="@dimen/dimension_12"
                 android:fontFamily="@font/baloo2_extrabold"
                 android:gravity="center_vertical"
                 android:text="@string/language"
                 android:textColor="@color/white"
-                android:textSize="18dp"
+                android:textSize="@dimen/dimension_18"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/ic_lang"
                 app:outerStrokeColor="@color/app_color"
-                app:outerStrokeWidth="1.3dp" />
+                app:outerStrokeWidth="@dimen/dimension_1_3" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/btnRate"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginHorizontal="20dp"
+            android:layout_height="@dimen/dimension_56"
+            android:layout_marginTop="@dimen/dimension_8"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             android:background="@drawable/bg_cosplay1"
             android:gravity="center_vertical"
             android:orientation="horizontal"
@@ -116,12 +116,12 @@
 
             <ImageView
                 android:id="@+id/ic_rate"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 android:layout_gravity="center_vertical"
-                android:layout_marginStart="20dp"
-                android:layout_marginTop="9.5dp"
-                android:layout_marginBottom="14.5dp"
+                android:layout_marginStart="@dimen/dimension_20"
+                android:layout_marginTop="@dimen/dimension_9_5"
+                android:layout_marginBottom="@dimen/dimension_14_5"
                 android:src="@drawable/ic_rate_set"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintDimensionRatio="1:1"
@@ -131,28 +131,28 @@
             <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                 android:id="@+id/txt2"
                 style="@style/single_marquee"
-                android:layout_width="0dp"
+                android:layout_width="@dimen/dimension_0"
                 android:layout_height="match_parent"
-                android:layout_marginTop="7dp"
-                android:layout_marginEnd="12dp"
-                android:layout_marginBottom="12dp"
+                android:layout_marginTop="@dimen/dimension_7"
+                android:layout_marginEnd="@dimen/dimension_12"
+                android:layout_marginBottom="@dimen/dimension_12"
                 android:fontFamily="@font/baloo2_extrabold"
                 android:gravity="center_vertical"
                 android:text="@string/rate_us"
                 android:textColor="@color/white"
-                android:textSize="18dp"
+                android:textSize="@dimen/dimension_18"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/ic_rate"
                 app:outerStrokeColor="@color/app_color"
-                app:outerStrokeWidth="1.3dp" />
+                app:outerStrokeWidth="@dimen/dimension_1_3" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/btnShare"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginHorizontal="20dp"
+            android:layout_height="@dimen/dimension_56"
+            android:layout_marginTop="@dimen/dimension_8"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             android:background="@drawable/bg_cosplay1"
             android:gravity="center_vertical"
             android:orientation="horizontal"
@@ -163,12 +163,12 @@
 
             <ImageView
                 android:id="@+id/ic_share"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 android:layout_gravity="center_vertical"
-                android:layout_marginStart="20dp"
-                android:layout_marginTop="9.5dp"
-                android:layout_marginBottom="14.5dp"
+                android:layout_marginStart="@dimen/dimension_20"
+                android:layout_marginTop="@dimen/dimension_9_5"
+                android:layout_marginBottom="@dimen/dimension_14_5"
                 android:src="@drawable/ic_share_set"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintDimensionRatio="1:1"
@@ -179,28 +179,28 @@
                 android:id="@+id/txt3"
 
                 style="@style/single_marquee"
-                android:layout_width="0dp"
+                android:layout_width="@dimen/dimension_0"
                 android:layout_height="match_parent"
-                android:layout_marginTop="7dp"
-                android:layout_marginEnd="12dp"
-                android:layout_marginBottom="12dp"
+                android:layout_marginTop="@dimen/dimension_7"
+                android:layout_marginEnd="@dimen/dimension_12"
+                android:layout_marginBottom="@dimen/dimension_12"
                 android:fontFamily="@font/baloo2_extrabold"
                 android:gravity="center_vertical"
                 android:text="@string/share_app"
                 android:textColor="@color/white"
-                android:textSize="18dp"
+                android:textSize="@dimen/dimension_18"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/ic_share"
                 app:outerStrokeColor="@color/app_color"
-                app:outerStrokeWidth="1.3dp" />
+                app:outerStrokeWidth="@dimen/dimension_1_3" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/btnPolicy"
             android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginHorizontal="20dp"
+            android:layout_height="@dimen/dimension_56"
+            android:layout_marginTop="@dimen/dimension_8"
+            android:layout_marginHorizontal="@dimen/dimension_20"
             android:background="@drawable/bg_cosplay1"
             android:gravity="center_vertical"
             android:orientation="horizontal"
@@ -211,12 +211,12 @@
 
             <ImageView
                 android:id="@+id/ic_policy"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
+                android:layout_width="@dimen/dimension_0"
+                android:layout_height="@dimen/dimension_0"
                 android:layout_gravity="center_vertical"
-                android:layout_marginStart="20dp"
-                android:layout_marginTop="9.5dp"
-                android:layout_marginBottom="14.5dp"
+                android:layout_marginStart="@dimen/dimension_20"
+                android:layout_marginTop="@dimen/dimension_9_5"
+                android:layout_marginBottom="@dimen/dimension_14_5"
                 android:src="@drawable/ic_policy_set"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintDimensionRatio="1:1"
@@ -226,20 +226,20 @@
             <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
                 android:id="@+id/txt4"
                 style="@style/single_marquee"
-                android:layout_width="0dp"
+                android:layout_width="@dimen/dimension_0"
                 android:layout_height="match_parent"
-                android:layout_marginTop="7dp"
-                android:layout_marginEnd="12dp"
-                android:layout_marginBottom="12dp"
+                android:layout_marginTop="@dimen/dimension_7"
+                android:layout_marginEnd="@dimen/dimension_12"
+                android:layout_marginBottom="@dimen/dimension_12"
                 android:fontFamily="@font/baloo2_extrabold"
                 android:gravity="center_vertical"
                 android:text="@string/privacy_policy"
                 android:textColor="@color/white"
-                android:textSize="18dp"
+                android:textSize="@dimen/dimension_18"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/ic_policy"
                 app:outerStrokeColor="@color/app_color"
-                app:outerStrokeWidth="1.3dp" />
+                app:outerStrokeWidth="@dimen/dimension_1_3" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 

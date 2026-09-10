@@ -2,16 +2,16 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="90dp"
+    android:layout_height="@dimen/dimension_90"
     android:background="@color/transparent">
 
     <!--    btnActionBarLeft-->
     <ImageView
         android:id="@+id/btnActionBarLeft"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="16dp"
-        android:layout_marginBottom="10dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
+        android:layout_marginStart="@dimen/dimension_16"
+        android:layout_marginBottom="@dimen/dimension_10"
         android:src="@drawable/back_app"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
@@ -21,14 +21,14 @@
     <!--    cvLogo-->
     <androidx.cardview.widget.CardView
         android:id="@+id/cvLogo"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="16dp"
-        android:layout_marginBottom="10dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
+        android:layout_marginStart="@dimen/dimension_16"
+        android:layout_marginBottom="@dimen/dimension_10"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
-        app:cardCornerRadius="8dp"
-        app:cardElevation="0dp"
+        app:cardCornerRadius="@dimen/dimension_8"
+        app:cardElevation="@dimen/dimension_0"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
@@ -44,12 +44,12 @@
     <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvStart"
         style="@style/single_marquee"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="16dp"
+        android:layout_marginHorizontal="@dimen/dimension_16"
         android:gravity="start|center_vertical"
         android:text="@string/language"
-        android:textSize="28dp"
+        android:textSize="@dimen/dimension_28"
         android:fontFamily="@font/baloo2_bold"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarLeft"
@@ -57,7 +57,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/btnActionBarLeft"
         app:outerStrokeColor="@color/app_color"
-        app:outerStrokeWidth="2dp"
+        app:outerStrokeWidth="@dimen/dimension_2"
         android:shadowRadius="5"
         android:shadowDy="-5"
         android:shadowDx="5"
@@ -69,12 +69,12 @@
     <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvCenter"
         style="@style/single_marquee"
-        android:layout_width="0dp"
+        android:layout_width="@dimen/dimension_0"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="25dp"
+        android:layout_marginHorizontal="@dimen/dimension_25"
         android:gravity="center"
         android:text="@string/language"
-        android:textSize="28dp"
+        android:textSize="@dimen/dimension_28"
         android:fontFamily="@font/baloo2_bold"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarLeft"
@@ -82,7 +82,7 @@
         app:layout_constraintStart_toEndOf="@+id/btnActionBarLeft"
         app:layout_constraintTop_toTopOf="@+id/btnActionBarLeft"
         app:outerStrokeColor="@color/app_color"
-        app:outerStrokeWidth="2dp"
+        app:outerStrokeWidth="@dimen/dimension_2"
         android:shadowRadius="5"
         android:shadowDy="-5"
         android:shadowDx="5"
@@ -92,8 +92,8 @@
     <!--    btnActionBarCenter-->
     <ImageView
         android:id="@+id/btnActionBarCenter"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarLeft"
@@ -102,8 +102,8 @@
         app:layout_constraintTop_toTopOf="@+id/btnActionBarLeft" />
     <ImageView
         android:id="@+id/btnActionBarCenter1"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarLeft"
@@ -113,8 +113,8 @@
     <!--    btnActionBarCenter-->
     <ImageView
         android:id="@+id/btnActionBarCenter2"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarLeft"
@@ -125,10 +125,10 @@
     <!--    btnActionBarNextToRight-->
     <ImageView
         android:id="@+id/btnActionBarNextToRight"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginEnd="5dp"
-        android:layout_marginBottom="10dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
+        android:layout_marginEnd="@dimen/dimension_5"
+        android:layout_marginBottom="@dimen/dimension_10"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -137,19 +137,19 @@
     <!--    btnActionBarRight-->
     <ImageView
         android:id="@+id/btnActionBarRight"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginEnd="13dp"
-        android:layout_marginBottom="10dp"
+        android:layout_width="@dimen/dimension_32_"
+        android:layout_height="@dimen/dimension_32_"
+        android:layout_marginEnd="@dimen/dimension_13"
+        android:layout_marginBottom="@dimen/dimension_10"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
     <ImageView
         android:id="@+id/btnActionBarNextToRight1"
-        android:layout_width="30dp"
-        android:layout_height="30dp"
-        android:layout_marginEnd="8dp"
+        android:layout_width="@dimen/dimension_30"
+        android:layout_height="@dimen/dimension_30"
+        android:layout_marginEnd="@dimen/dimension_8"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarRight1"
@@ -159,9 +159,9 @@
 
     <ImageView
         android:id="@+id/btnActionBarRight1"
-        android:layout_width="30dp"
-        android:layout_height="30dp"
-        android:layout_marginEnd="13dp"
+        android:layout_width="@dimen/dimension_30"
+        android:layout_height="@dimen/dimension_30"
+        android:layout_marginEnd="@dimen/dimension_13"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:visibility="invisible"
         app:layout_constraintTop_toTopOf="@+id/btnActionBarRight"
@@ -171,10 +171,10 @@
     <!--            btnActionBarRightText-->
     <FrameLayout
         android:id="@+id/btnActionBarRightText"
-        android:layout_width="70dp"
-        android:layout_height="30dp"
+        android:layout_width="@dimen/dimension_70"
+        android:layout_height="@dimen/dimension_30"
         android:visibility="gone"
-        android:layout_marginEnd="16dp"
+        android:layout_marginEnd="@dimen/dimension_16"
         android:background="@drawable/frame_select_language"
         app:layout_constraintBottom_toBottomOf="@+id/btnActionBarRight"
         app:layout_constraintEnd_toEndOf="parent"
@@ -189,7 +189,7 @@
             android:gravity="center"
             android:text="@string/next"
             android:textColor="@color/white"
-            android:textSize="16dp" />
+            android:textSize="@dimen/dimension_16" />
     </FrameLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

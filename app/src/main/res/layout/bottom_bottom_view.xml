@@ -4,8 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    app:cardCornerRadius="100dp"
-    app:cardElevation="100dp">
+    app:cardCornerRadius="@dimen/dimension_100"
+    app:cardElevation="@dimen/dimension_100">
 
     <com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
         android:id="@+id/tvButton"
@@ -15,11 +15,11 @@
         android:gravity="end"
         android:layout_gravity="end"
         android:includeFontPadding="false"
-        android:paddingHorizontal="16dp"
+        android:paddingHorizontal="@dimen/dimension_16"
         android:textColor="@color/app_color"
         app:outerStrokeColor="@color/app_color6"
-        app:outerStrokeWidth="1dp"
-        android:textSize="16sp"
+        app:outerStrokeWidth="@dimen/dimension_1"
+        android:textSize="@dimen/text_size_16"
         tools:text="Next" />
 
     <androidx.cardview.widget.CardView
@@ -27,18 +27,18 @@
         android:visibility="gone"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:cardCornerRadius="10dp"
-        app:strokeWidth="0dp"
+        app:cardCornerRadius="@dimen/dimension_10"
+        app:strokeWidth="@dimen/dimension_0"
         app:cardBackgroundColor="@color/app_color">
         <TextView
             android:id="@+id/tvBtnIntroText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:paddingVertical="10dp"
+            android:paddingVertical="@dimen/dimension_10"
             android:fontFamily="@font/baloo2_bold"
             android:textColor="@color/white"
-            android:textSize="16sp"
+            android:textSize="@dimen/text_size_16"
             tools:text="Next" />
     </androidx.cardview.widget.CardView>
 
